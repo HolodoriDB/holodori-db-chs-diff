@@ -742,6 +742,34 @@
         }
     },
     {
+        "id": "la-generated-live_active_skill-card-00030-5-uniq-0125-00.1-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00030-5-uniq-0125-00.1-description",
+            "text": "每 32 秒以高概率在 11 秒内得分提升50% 队伍中有至少2名5期生时得分提升105% "
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-00030-5-uniq-0125-00.2-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00030-5-uniq-0125-00.2-description",
+            "text": "每 32 秒以高概率在 11 秒内得分提升[highlight]65[/highlight]% 队伍中有至少2名5期生时得分提升[highlight]125[/highlight]% "
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-00037-5-uniq-0124-00.1-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00037-5-uniq-0124-00.1-description",
+            "text": "每 28 秒以高概率在 9 秒内得分提升95% 队伍中有至少2名holoX时得分辅助效果10% "
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-00037-5-uniq-0124-00.2-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00037-5-uniq-0124-00.2-description",
+            "text": "每 28 秒以高概率在 9 秒内得分提升[highlight]110[/highlight]% 队伍中有至少2名holoX时得分辅助效果[highlight]15[/highlight]% "
+        }
+    },
+    {
         "id": "la-generated-live_active_skill-card-04003-5-uniq-0044-00.1-description",
         "data": {
             "id": "la-generated-live_active_skill-card-04003-5-uniq-0044-00.1-description",

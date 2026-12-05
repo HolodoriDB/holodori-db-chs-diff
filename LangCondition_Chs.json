@@ -21,6 +21,13 @@
         }
     },
     {
+        "id": "la-cd-event-exchange_booth_fixed_item-item-mini_game_fishing_coin",
+        "data": {
+            "id": "la-cd-event-exchange_booth_fixed_item-item-mini_game_fishing_coin",
+            "text": "解锁条件：完成第3章主线任务"
+        }
+    },
+    {
         "id": "la-cd-exchange_booth-facility-a01-exchangebooth-facility_item-unlock",
         "data": {
             "id": "la-cd-exchange_booth-facility-a01-exchangebooth-facility_item-unlock",

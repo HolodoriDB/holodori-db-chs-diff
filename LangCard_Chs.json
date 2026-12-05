@@ -147,6 +147,13 @@
         }
     },
     {
+        "id": "la-card_flavor-00030-5-uniq-0125-00",
+        "data": {
+            "id": "la-card_flavor-00030-5-uniq-0125-00",
+            "text": "微醉女孩与心动派对"
+        }
+    },
+    {
         "id": "la-card_flavor-00031-5-uniq-0105-00",
         "data": {
             "id": "la-card_flavor-00031-5-uniq-0105-00",
@@ -186,6 +193,13 @@
         "data": {
             "id": "la-card_flavor-00037-5-uniq-0086-00",
             "text": "回眸一笑的aventure"
+        }
+    },
+    {
+        "id": "la-card_flavor-00037-5-uniq-0124-00",
+        "data": {
+            "id": "la-card_flavor-00037-5-uniq-0124-00",
+            "text": "策略型博士与着迷派对"
         }
     },
     {

@@ -714,6 +714,34 @@
         }
     },
     {
+        "id": "la-generated-live_special_skill-card-00030-5-uniq-0125-00.1-description",
+        "data": {
+            "id": "la-generated-live_special_skill-card-00030-5-uniq-0125-00.1-description",
+            "text": "在 11 秒内得分辅助效果110%技能发动概率提升35%"
+        }
+    },
+    {
+        "id": "la-generated-live_special_skill-card-00030-5-uniq-0125-00.2-description",
+        "data": {
+            "id": "la-generated-live_special_skill-card-00030-5-uniq-0125-00.2-description",
+            "text": "在 11 秒内得分辅助效果[highlight]130[/highlight]%技能发动概率提升[highlight]45[/highlight]%"
+        }
+    },
+    {
+        "id": "la-generated-live_special_skill-card-00037-5-uniq-0124-00.1-description",
+        "data": {
+            "id": "la-generated-live_special_skill-card-00037-5-uniq-0124-00.1-description",
+            "text": "在 14 秒内得分辅助效果95%"
+        }
+    },
+    {
+        "id": "la-generated-live_special_skill-card-00037-5-uniq-0124-00.2-description",
+        "data": {
+            "id": "la-generated-live_special_skill-card-00037-5-uniq-0124-00.2-description",
+            "text": "在 14 秒内得分辅助效果[highlight]115[/highlight]%"
+        }
+    },
+    {
         "id": "la-generated-live_special_skill-card-00036-5-uniq-0029-00.2-description",
         "data": {
             "id": "la-generated-live_special_skill-card-00036-5-uniq-0029-00.2-description",
