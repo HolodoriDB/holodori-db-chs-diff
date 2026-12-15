@@ -418,5 +418,61 @@
             "id": "la-event_story_chapter-marathon_event-relay-004-chapter-05-02",
             "text": "最棒的穿搭"
         }
+    },
+    {
+        "id": "la-event_story_chapter-marathon_event-relay-005-chapter-01-01",
+        "data": {
+            "id": "la-event_story_chapter-marathon_event-relay-005-chapter-01-01",
+            "text": "走吧！就我们三人"
+        }
+    },
+    {
+        "id": "la-event_story_chapter-marathon_event-relay-005-chapter-01-02",
+        "data": {
+            "id": "la-event_story_chapter-marathon_event-relay-005-chapter-01-02",
+            "text": "乐趣也是3人份！"
+        }
+    },
+    {
+        "id": "la-event_story_chapter-marathon_event-relay-005-chapter-02-01",
+        "data": {
+            "id": "la-event_story_chapter-marathon_event-relay-005-chapter-02-01",
+            "text": "派队就要开始啦！"
+        }
+    },
+    {
+        "id": "la-event_story_chapter-marathon_event-relay-005-chapter-02-02",
+        "data": {
+            "id": "la-event_story_chapter-marathon_event-relay-005-chapter-02-02",
+            "text": "与最喜欢的2人一起！"
+        }
+    },
+    {
+        "id": "la-event_story_chapter-marathon_event-relay-005-chapter-03-01",
+        "data": {
+            "id": "la-event_story_chapter-marathon_event-relay-005-chapter-03-01",
+            "text": "嗯？好像有點飄？"
+        }
+    },
+    {
+        "id": "la-event_story_chapter-marathon_event-relay-005-chapter-03-02",
+        "data": {
+            "id": "la-event_story_chapter-marathon_event-relay-005-chapter-03-02",
+            "text": "果然飘了吗？！"
+        }
+    },
+    {
+        "id": "la-event_story_chapter-marathon_event-relay-005-chapter-04-01",
+        "data": {
+            "id": "la-event_story_chapter-marathon_event-relay-005-chapter-04-01",
+            "text": "出游永不落幕"
+        }
+    },
+    {
+        "id": "la-event_story_chapter-marathon_event-relay-005-chapter-04-02",
+        "data": {
+            "id": "la-event_story_chapter-marathon_event-relay-005-chapter-04-02",
+            "text": "更加更加在一起"
+        }
     }
 ]

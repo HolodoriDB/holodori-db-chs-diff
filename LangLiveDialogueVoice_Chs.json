@@ -42,6 +42,13 @@
         }
     },
     {
+        "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_myself",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_myself",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】SP技能"
+        }
+    },
+    {
         "id": "la-name_cv-live_dial_chr-00014_00014-5-uniq-0075-00_myself",
         "data": {
             "id": "la-name_cv-live_dial_chr-00014_00014-5-uniq-0075-00_myself",
@@ -175,6 +182,13 @@
         }
     },
     {
+        "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_myself",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_myself",
+            "text": "【背负着闪烁的星星 波尔卡】SP技能"
+        }
+    },
+    {
         "id": "la-name_cv-live_dial_chr-00035_00035-5-uniq-0082-00_myself",
         "data": {
             "id": "la-name_cv-live_dial_chr-00035_00035-5-uniq-0082-00_myself",
@@ -301,6 +315,13 @@
         }
     },
     {
+        "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_myself",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_myself",
+            "text": "【永远夏日的阳光欢庆 Baelz】SP技能"
+        }
+    },
+    {
         "id": "la-name_cv-live_dial_chr-04013_04013-5-uniq-0083-00_myself",
         "data": {
             "id": "la-name_cv-live_dial_chr-04013_04013-5-uniq-0083-00_myself",
@@ -354,6 +375,13 @@
         "data": {
             "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0091-00_myself",
             "text": "【为夏夜添彩的Brilliant Smile 莉莉华】SP技能"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_myself",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_myself",
+            "text": "【Dazzling Private Meeting 莉莉华】SP技能"
         }
     },
     {
@@ -956,6 +984,62 @@
         "data": {
             "id": "la-name_live_dial_voice_card_00012-5-uniq-0062-00_06002-to-00012",
             "text": "【Energetic水花！ 昴】奏&昴"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00004-to-00012",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00004-to-00012",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】亚绮&昴"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00012-to-00004",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00012-to-00004",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】昴&亚绮"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00012-to-00016",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00012-to-00016",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】昴&小粥"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00012-to-00031",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00012-to-00031",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】昴&音音"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00012-to-00035",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00012-to-00035",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】昴&拉普拉斯"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00016-to-00012",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00016-to-00012",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】小粥&昴"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00031-to-00012",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00031-to-00012",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】音音&昴"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00035-to-00012",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00035-to-00012",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】拉普拉斯&昴"
         }
     },
     {
@@ -2387,6 +2471,62 @@
         }
     },
     {
+        "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00001-to-00034",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00001-to-00034",
+            "text": "【背负着闪烁的星星 波尔卡】空&波尔卡"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00006-to-00034",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00006-to-00034",
+            "text": "【背负着闪烁的星星 波尔卡】吹雪&波尔卡"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00018-to-00034",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00018-to-00034",
+            "text": "【背负着闪烁的星星 波尔卡】彗星&波尔卡"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00032-to-00034",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00032-to-00034",
+            "text": "【背负着闪烁的星星 波尔卡】牡丹&波尔卡"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00034-to-00001",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00034-to-00001",
+            "text": "【背负着闪烁的星星 波尔卡】波尔卡&空"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00034-to-00006",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00034-to-00006",
+            "text": "【背负着闪烁的星星 波尔卡】波尔卡&吹雪"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00034-to-00018",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00034-to-00018",
+            "text": "【背负着闪烁的星星 波尔卡】波尔卡&彗星"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00034-to-00032",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00034-to-00032",
+            "text": "【背负着闪烁的星星 波尔卡】波尔卡&牡丹"
+        }
+    },
+    {
         "id": "la-name_live_dial_voice_card_00035-5-uniq-0028-00_00035-to-00036",
         "data": {
             "id": "la-name_live_dial_voice_card_00035-5-uniq-0028-00_00035-to-00036",
@@ -3738,6 +3878,62 @@
         }
     },
     {
+        "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_00027-to-04012",
+        "data": {
+            "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_00027-to-04012",
+            "text": "【永远夏日的阳光欢庆 Baelz】永远&Baelz"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_03004-to-04012",
+        "data": {
+            "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_03004-to-04012",
+            "text": "【永远夏日的阳光欢庆 Baelz】Ollie&Baelz"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04007-to-04012",
+        "data": {
+            "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04007-to-04012",
+            "text": "【永远夏日的阳光欢庆 Baelz】IRyS&Baelz"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04010-to-04012",
+        "data": {
+            "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04010-to-04012",
+            "text": "【永远夏日的阳光欢庆 Baelz】Kronii&Baelz"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04012-to-00027",
+        "data": {
+            "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04012-to-00027",
+            "text": "【永远夏日的阳光欢庆 Baelz】Baelz&永远"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04012-to-03004",
+        "data": {
+            "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04012-to-03004",
+            "text": "【永远夏日的阳光欢庆 Baelz】Baelz&Ollie"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04012-to-04007",
+        "data": {
+            "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04012-to-04007",
+            "text": "【永远夏日的阳光欢庆 Baelz】Baelz&IRyS"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04012-to-04010",
+        "data": {
+            "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04012-to-04010",
+            "text": "【永远夏日的阳光欢庆 Baelz】Baelz&Kronii"
+        }
+    },
+    {
         "id": "la-name_live_dial_voice_card_04013-5-uniq-0052-00_04013-to-04014",
         "data": {
             "id": "la-name_live_dial_voice_card_04013-5-uniq-0052-00_04013-to-04014",
@@ -4372,6 +4568,62 @@
         "data": {
             "id": "la-name_live_dial_voice_card_06003-5-uniq-0091-00_06003-to-04012",
             "text": "【为夏夜添彩的Brilliant Smile 莉莉华】莉莉华&Baelz"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_00005-to-06003",
+        "data": {
+            "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_00005-to-06003",
+            "text": "【Dazzling Private Meeting 莉莉华】心&莉莉华"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_00037-to-06003",
+        "data": {
+            "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_00037-to-06003",
+            "text": "【Dazzling Private Meeting 莉莉华】小夜璃&莉莉华"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_03007-to-06003",
+        "data": {
+            "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_03007-to-06003",
+            "text": "【Dazzling Private Meeting 莉莉华】Zeta&莉莉华"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_06003-to-00005",
+        "data": {
+            "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_06003-to-00005",
+            "text": "【Dazzling Private Meeting 莉莉华】莉莉华&心"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_06003-to-00037",
+        "data": {
+            "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_06003-to-00037",
+            "text": "【Dazzling Private Meeting 莉莉华】莉莉华&小夜璃"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_06003-to-03007",
+        "data": {
+            "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_06003-to-03007",
+            "text": "【Dazzling Private Meeting 莉莉华】莉莉华&Zeta"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_06003-to-06004",
+        "data": {
+            "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_06003-to-06004",
+            "text": "【Dazzling Private Meeting 莉莉华】莉莉华&螺钿"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_06004-to-06003",
+        "data": {
+            "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_06004-to-06003",
+            "text": "【Dazzling Private Meeting 莉莉华】螺钿&莉莉华"
         }
     },
     {

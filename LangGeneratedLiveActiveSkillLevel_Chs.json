@@ -770,6 +770,62 @@
         }
     },
     {
+        "id": "la-generated-live_active_skill-card-00012-5-uniq-0126-00.1-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00012-5-uniq-0126-00.1-description",
+            "text": "队伍中有至少2名[attribute=happy]快乐类型[/attribute]的角色时，每 31 秒以高概率发动。在 10 秒内得分提升110% "
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-00012-5-uniq-0126-00.2-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00012-5-uniq-0126-00.2-description",
+            "text": "队伍中有至少2名[attribute=happy]快乐类型[/attribute]的角色时，每 31 秒以高概率发动。在 10 秒内得分提升[highlight]130[/highlight]% "
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-00034-5-uniq-0127-00.1-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00034-5-uniq-0127-00.1-description",
+            "text": "每 17 秒以中等概率在 6 秒内得分提升90% 队伍中有至少2名5期生时得分辅助效果10% "
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-00034-5-uniq-0127-00.2-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-00034-5-uniq-0127-00.2-description",
+            "text": "每 17 秒以中等概率在 6 秒内得分提升[highlight]105[/highlight]% 队伍中有至少2名5期生时得分辅助效果[highlight]15[/highlight]% "
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-04012-5-uniq-0129-00.1-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-04012-5-uniq-0129-00.1-description",
+            "text": "每 27 秒以高概率在 9 秒内得分提升50% 达成40连击以上得分提升105% "
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-04012-5-uniq-0129-00.2-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-04012-5-uniq-0129-00.2-description",
+            "text": "每 27 秒以高概率在 9 秒内得分提升[highlight]60[/highlight]% 达成40连击以上得分提升[highlight]125[/highlight]% "
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-06003-5-uniq-0128-00.1-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-06003-5-uniq-0128-00.1-description",
+            "text": "队伍中有至少2名[attribute=pure]纯洁类型[/attribute]的角色时，每 23 秒以高概率发动。在 8 秒内得分提升100% "
+        }
+    },
+    {
+        "id": "la-generated-live_active_skill-card-06003-5-uniq-0128-00.2-description",
+        "data": {
+            "id": "la-generated-live_active_skill-card-06003-5-uniq-0128-00.2-description",
+            "text": "队伍中有至少2名[attribute=pure]纯洁类型[/attribute]的角色时，每 23 秒以高概率发动。在 8 秒内得分提升[highlight]120[/highlight]% "
+        }
+    },
+    {
         "id": "la-generated-live_active_skill-card-04003-5-uniq-0044-00.1-description",
         "data": {
             "id": "la-generated-live_active_skill-card-04003-5-uniq-0044-00.1-description",

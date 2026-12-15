@@ -727,6 +727,54 @@
         }
     },
     {
+        "id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-detail",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-detail",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】聊天"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-get",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-get"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-01",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-01",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】绽放1"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-02",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-02",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】绽放2"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-03",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-03",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】绽放3"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-04",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-04",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】绽放4"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-05",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-05",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】绽放5"
+        }
+    },
+    {
         "id": "la-name_cv-cmn_chr-00013_00013-5-uniq-0002-00_card-detail",
         "data": {
             "id": "la-name_cv-cmn_chr-00013_00013-5-uniq-0002-00_card-detail",
@@ -2452,6 +2500,54 @@
         "data": {
             "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0090-00_card-potential-05",
             "text": "【分享幸福Meat For You 波尔卡】绽放5"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-detail",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-detail",
+            "text": "【背负着闪烁的星星 波尔卡】聊天"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-get",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-get"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-01",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-01",
+            "text": "【背负着闪烁的星星 波尔卡】绽放1"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-02",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-02",
+            "text": "【背负着闪烁的星星 波尔卡】绽放2"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-03",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-03",
+            "text": "【背负着闪烁的星星 波尔卡】绽放3"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-04",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-04",
+            "text": "【背负着闪烁的星星 波尔卡】绽放4"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-05",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-05",
+            "text": "【背负着闪烁的星星 波尔卡】绽放5"
         }
     },
     {
@@ -4231,6 +4327,54 @@
         }
     },
     {
+        "id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-detail",
+        "data": {
+            "id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-detail",
+            "text": "【永远夏日的阳光欢庆 Baelz】聊天"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-get",
+        "data": {
+            "id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-get"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-01",
+        "data": {
+            "id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-01",
+            "text": "【永远夏日的阳光欢庆 Baelz】绽放1"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-02",
+        "data": {
+            "id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-02",
+            "text": "【永远夏日的阳光欢庆 Baelz】绽放2"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-03",
+        "data": {
+            "id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-03",
+            "text": "【永远夏日的阳光欢庆 Baelz】绽放3"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-04",
+        "data": {
+            "id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-04",
+            "text": "【永远夏日的阳光欢庆 Baelz】绽放4"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-05",
+        "data": {
+            "id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-05",
+            "text": "【永远夏日的阳光欢庆 Baelz】绽放5"
+        }
+    },
+    {
         "id": "la-name_cv-cmn_chr-04013_04013-5-uniq-0052-00_card-detail",
         "data": {
             "id": "la-name_cv-cmn_chr-04013_04013-5-uniq-0052-00_card-detail",
@@ -4951,6 +5095,54 @@
         }
     },
     {
+        "id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-detail",
+        "data": {
+            "id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-detail",
+            "text": "【Dazzling Private Meeting 莉莉华】聊天"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-get",
+        "data": {
+            "id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-get"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-01",
+        "data": {
+            "id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-01",
+            "text": "【Dazzling Private Meeting 莉莉华】绽放1"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-02",
+        "data": {
+            "id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-02",
+            "text": "【Dazzling Private Meeting 莉莉华】绽放2"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-03",
+        "data": {
+            "id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-03",
+            "text": "【Dazzling Private Meeting 莉莉华】绽放3"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-04",
+        "data": {
+            "id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-04",
+            "text": "【Dazzling Private Meeting 莉莉华】绽放4"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-05",
+        "data": {
+            "id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-05",
+            "text": "【Dazzling Private Meeting 莉莉华】绽放5"
+        }
+    },
+    {
         "id": "la-name_cv-cmn_chr-06004_06004-5-uniq-0060-00_card-detail",
         "data": {
             "id": "la-name_cv-cmn_chr-06004_06004-5-uniq-0060-00_card-detail",
@@ -5462,6 +5654,20 @@
         "data": {
             "id": "la-name_cv-live_cmn_chr-00012_00012-5-uniq-0062-00_start-card",
             "text": "【Energetic水花！ 昴】演出开始"
+        }
+    },
+    {
+        "id": "la-name_cv-live_cmn_chr-00012_00012-5-uniq-0126-00_skill-card",
+        "data": {
+            "id": "la-name_cv-live_cmn_chr-00012_00012-5-uniq-0126-00_skill-card",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】技能"
+        }
+    },
+    {
+        "id": "la-name_cv-live_cmn_chr-00012_00012-5-uniq-0126-00_start-card",
+        "data": {
+            "id": "la-name_cv-live_cmn_chr-00012_00012-5-uniq-0126-00_start-card",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】演出开始"
         }
     },
     {
@@ -6204,6 +6410,20 @@
         "data": {
             "id": "la-name_cv-live_cmn_chr-00034_00034-5-uniq-0090-00_start-card",
             "text": "【分享幸福Meat For You 波尔卡】演出开始"
+        }
+    },
+    {
+        "id": "la-name_cv-live_cmn_chr-00034_00034-5-uniq-0127-00_skill-card",
+        "data": {
+            "id": "la-name_cv-live_cmn_chr-00034_00034-5-uniq-0127-00_skill-card",
+            "text": "【背负着闪烁的星星 波尔卡】技能"
+        }
+    },
+    {
+        "id": "la-name_cv-live_cmn_chr-00034_00034-5-uniq-0127-00_start-card",
+        "data": {
+            "id": "la-name_cv-live_cmn_chr-00034_00034-5-uniq-0127-00_start-card",
+            "text": "【背负着闪烁的星星 波尔卡】演出开始"
         }
     },
     {
@@ -6991,6 +7211,20 @@
         }
     },
     {
+        "id": "la-name_cv-live_cmn_chr-04012_04012-5-uniq-0129-00_skill-card",
+        "data": {
+            "id": "la-name_cv-live_cmn_chr-04012_04012-5-uniq-0129-00_skill-card",
+            "text": "【永远夏日的阳光欢庆 Baelz】技能"
+        }
+    },
+    {
+        "id": "la-name_cv-live_cmn_chr-04012_04012-5-uniq-0129-00_start-card",
+        "data": {
+            "id": "la-name_cv-live_cmn_chr-04012_04012-5-uniq-0129-00_start-card",
+            "text": "【永远夏日的阳光欢庆 Baelz】演出开始"
+        }
+    },
+    {
         "id": "la-name_cv-live_cmn_chr-04012_myself-001",
         "data": {
             "id": "la-name_cv-live_cmn_chr-04012_myself-001",
@@ -7296,6 +7530,20 @@
         "data": {
             "id": "la-name_cv-live_cmn_chr-06003_06003-5-uniq-0091-00_start-card",
             "text": "【为夏夜添彩的Brilliant Smile 莉莉华】演出开始"
+        }
+    },
+    {
+        "id": "la-name_cv-live_cmn_chr-06003_06003-5-uniq-0128-00_skill-card",
+        "data": {
+            "id": "la-name_cv-live_cmn_chr-06003_06003-5-uniq-0128-00_skill-card",
+            "text": "【Dazzling Private Meeting 莉莉华】技能"
+        }
+    },
+    {
+        "id": "la-name_cv-live_cmn_chr-06003_06003-5-uniq-0128-00_start-card",
+        "data": {
+            "id": "la-name_cv-live_cmn_chr-06003_06003-5-uniq-0128-00_start-card",
+            "text": "【Dazzling Private Meeting 莉莉华】演出开始"
         }
     },
     {
@@ -7996,6 +8244,20 @@
         "data": {
             "id": "la-name_cv-live_dial_chr-00001_00032-to-00001",
             "text": "牡丹&空"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00001_00034-5-uniq-0127-00_00001-to-00034",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00001_00034-5-uniq-0127-00_00001-to-00034",
+            "text": "【背负着闪烁的星星 波尔卡】空&波尔卡"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00001_00034-5-uniq-0127-00_00034-to-00001",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00001_00034-5-uniq-0127-00_00034-to-00001",
+            "text": "【背负着闪烁的星星 波尔卡】波尔卡&空"
         }
     },
     {
@@ -9630,6 +9892,20 @@
         }
     },
     {
+        "id": "la-name_cv-live_dial_chr-00004_00012-5-uniq-0126-00_00004-to-00012",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00004_00012-5-uniq-0126-00_00004-to-00012",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】亚绮&昴"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00004_00012-5-uniq-0126-00_00012-to-00004",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00004_00012-5-uniq-0126-00_00012-to-00004",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】昴&亚绮"
+        }
+    },
+    {
         "id": "la-name_cv-live_dial_chr-00004_00012-to-00004",
         "data": {
             "id": "la-name_cv-live_dial_chr-00004_00012-to-00004",
@@ -10736,6 +11012,20 @@
         }
     },
     {
+        "id": "la-name_cv-live_dial_chr-00005_06003-5-uniq-0128-00_00005-to-06003",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00005_06003-5-uniq-0128-00_00005-to-06003",
+            "text": "【Dazzling Private Meeting 莉莉华】心&莉莉华"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00005_06003-5-uniq-0128-00_06003-to-00005",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00005_06003-5-uniq-0128-00_06003-to-00005",
+            "text": "【Dazzling Private Meeting 莉莉华】莉莉华&心"
+        }
+    },
+    {
         "id": "la-name_cv-live_dial_chr-00005_06003-to-00005",
         "data": {
             "id": "la-name_cv-live_dial_chr-00005_06003-to-00005",
@@ -11489,6 +11779,20 @@
         "data": {
             "id": "la-name_cv-live_dial_chr-00006_00032-to-00006",
             "text": "牡丹&吹雪"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00006_00034-5-uniq-0127-00_00006-to-00034",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00006_00034-5-uniq-0127-00_00006-to-00034",
+            "text": "【背负着闪烁的星星 波尔卡】吹雪&波尔卡"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00006_00034-5-uniq-0127-00_00034-to-00006",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00006_00034-5-uniq-0127-00_00034-to-00006",
+            "text": "【背负着闪烁的星星 波尔卡】波尔卡&吹雪"
         }
     },
     {
@@ -14457,6 +14761,69 @@
         "data": {
             "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0062-00_myself",
             "text": "【Energetic水花！ 昴】SP技能"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00004-to-00012",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00004-to-00012",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】亚绮&昴"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00004",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00004",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】昴&亚绮"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00016",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00016",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】昴&小粥"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00031",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00031",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】昴&音音"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00035",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00035",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】昴&拉普拉斯"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00016-to-00012",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00016-to-00012",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】小粥&昴"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00031-to-00012",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00031-to-00012",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】音音&昴"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00035-to-00012",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00035-to-00012",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】拉普拉斯&昴"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_myself",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_myself",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】SP技能"
         }
     },
     {
@@ -17995,6 +18362,20 @@
         }
     },
     {
+        "id": "la-name_cv-live_dial_chr-00016_00012-5-uniq-0126-00_00012-to-00016",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00016_00012-5-uniq-0126-00_00012-to-00016",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】昴&小粥"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00016_00012-5-uniq-0126-00_00016-to-00012",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00016_00012-5-uniq-0126-00_00016-to-00012",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】小粥&昴"
+        }
+    },
+    {
         "id": "la-name_cv-live_dial_chr-00016_00012-to-00016",
         "data": {
             "id": "la-name_cv-live_dial_chr-00016_00012-to-00016",
@@ -20358,6 +20739,20 @@
         "data": {
             "id": "la-name_cv-live_dial_chr-00018_00032-to-00018",
             "text": "牡丹&彗星"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00018_00034-5-uniq-0127-00_00018-to-00034",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00018_00034-5-uniq-0127-00_00018-to-00034",
+            "text": "【背负着闪烁的星星 波尔卡】彗星&波尔卡"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00018_00034-5-uniq-0127-00_00034-to-00018",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00018_00034-5-uniq-0127-00_00034-to-00018",
+            "text": "【背负着闪烁的星星 波尔卡】波尔卡&彗星"
         }
     },
     {
@@ -25996,6 +26391,20 @@
         }
     },
     {
+        "id": "la-name_cv-live_dial_chr-00027_04012-5-uniq-0129-00_00027-to-04012",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00027_04012-5-uniq-0129-00_00027-to-04012",
+            "text": "【永远夏日的阳光欢庆 Baelz】永远&Baelz"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00027_04012-5-uniq-0129-00_04012-to-00027",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00027_04012-5-uniq-0129-00_04012-to-00027",
+            "text": "【永远夏日的阳光欢庆 Baelz】Baelz&永远"
+        }
+    },
+    {
         "id": "la-name_cv-live_dial_chr-00027_04012-to-00027",
         "data": {
             "id": "la-name_cv-live_dial_chr-00027_04012-to-00027",
@@ -28082,6 +28491,20 @@
         }
     },
     {
+        "id": "la-name_cv-live_dial_chr-00031_00012-5-uniq-0126-00_00012-to-00031",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00031_00012-5-uniq-0126-00_00012-to-00031",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】昴&音音"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00031_00012-5-uniq-0126-00_00031-to-00012",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00031_00012-5-uniq-0126-00_00031-to-00012",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】音音&昴"
+        }
+    },
+    {
         "id": "la-name_cv-live_dial_chr-00031_00012-to-00031",
         "data": {
             "id": "la-name_cv-live_dial_chr-00031_00012-to-00031",
@@ -29573,6 +29996,20 @@
         }
     },
     {
+        "id": "la-name_cv-live_dial_chr-00032_00034-5-uniq-0127-00_00032-to-00034",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00032_00034-5-uniq-0127-00_00032-to-00034",
+            "text": "【背负着闪烁的星星 波尔卡】牡丹&波尔卡"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00032_00034-5-uniq-0127-00_00034-to-00032",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00032_00034-5-uniq-0127-00_00034-to-00032",
+            "text": "【背负着闪烁的星星 波尔卡】波尔卡&牡丹"
+        }
+    },
+    {
         "id": "la-name_cv-live_dial_chr-00032_00034-to-00032",
         "data": {
             "id": "la-name_cv-live_dial_chr-00032_00034-to-00032",
@@ -30144,6 +30581,69 @@
         "data": {
             "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0090-00_myself",
             "text": "【分享幸福Meat For You 波尔卡】SP技能"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00001-to-00034",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00001-to-00034",
+            "text": "【背负着闪烁的星星 波尔卡】空&波尔卡"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00006-to-00034",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00006-to-00034",
+            "text": "【背负着闪烁的星星 波尔卡】吹雪&波尔卡"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00018-to-00034",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00018-to-00034",
+            "text": "【背负着闪烁的星星 波尔卡】彗星&波尔卡"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00032-to-00034",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00032-to-00034",
+            "text": "【背负着闪烁的星星 波尔卡】牡丹&波尔卡"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00001",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00001",
+            "text": "【背负着闪烁的星星 波尔卡】波尔卡&空"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00006",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00006",
+            "text": "【背负着闪烁的星星 波尔卡】波尔卡&吹雪"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00018",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00018",
+            "text": "【背负着闪烁的星星 波尔卡】波尔卡&彗星"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00032",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00032",
+            "text": "【背负着闪烁的星星 波尔卡】波尔卡&牡丹"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_myself",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_myself",
+            "text": "【背负着闪烁的星星 波尔卡】SP技能"
         }
     },
     {
@@ -30837,6 +31337,20 @@
         "data": {
             "id": "la-name_cv-live_dial_chr-00035_00011-to-00035",
             "text": "巧可&拉普拉斯"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00035_00012-5-uniq-0126-00_00012-to-00035",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00035_00012-5-uniq-0126-00_00012-to-00035",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】昴&拉普拉斯"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00035_00012-5-uniq-0126-00_00035-to-00012",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00035_00012-5-uniq-0126-00_00035-to-00012",
+            "text": "【回转☆Ducky Merry-Go-Round 昴】拉普拉斯&昴"
         }
     },
     {
@@ -33497,6 +34011,20 @@
         "data": {
             "id": "la-name_cv-live_dial_chr-00037_06003-5-uniq-0091-00_06003-to-00037",
             "text": "【为夏夜添彩的Brilliant Smile 莉莉华】莉莉华&小夜璃"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00037_06003-5-uniq-0128-00_00037-to-06003",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00037_06003-5-uniq-0128-00_00037-to-06003",
+            "text": "【Dazzling Private Meeting 莉莉华】小夜璃&莉莉华"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00037_06003-5-uniq-0128-00_06003-to-00037",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00037_06003-5-uniq-0128-00_06003-to-00037",
+            "text": "【Dazzling Private Meeting 莉莉华】莉莉华&小夜璃"
         }
     },
     {
@@ -37658,6 +38186,20 @@
         }
     },
     {
+        "id": "la-name_cv-live_dial_chr-03004_04012-5-uniq-0129-00_03004-to-04012",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-03004_04012-5-uniq-0129-00_03004-to-04012",
+            "text": "【永远夏日的阳光欢庆 Baelz】Ollie&Baelz"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-03004_04012-5-uniq-0129-00_04012-to-03004",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-03004_04012-5-uniq-0129-00_04012-to-03004",
+            "text": "【永远夏日的阳光欢庆 Baelz】Baelz&Ollie"
+        }
+    },
+    {
         "id": "la-name_cv-live_dial_chr-03004_04012-to-03004",
         "data": {
             "id": "la-name_cv-live_dial_chr-03004_04012-to-03004",
@@ -40350,6 +40892,20 @@
         "data": {
             "id": "la-name_cv-live_dial_chr-03007_06002-to-03007",
             "text": "奏&Zeta"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-03007_06003-5-uniq-0128-00_03007-to-06003",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-03007_06003-5-uniq-0128-00_03007-to-06003",
+            "text": "【Dazzling Private Meeting 莉莉华】Zeta&莉莉华"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-03007_06003-5-uniq-0128-00_06003-to-03007",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-03007_06003-5-uniq-0128-00_06003-to-03007",
+            "text": "【Dazzling Private Meeting 莉莉华】莉莉华&Zeta"
         }
     },
     {
@@ -45680,6 +46236,20 @@
         }
     },
     {
+        "id": "la-name_cv-live_dial_chr-04007_04012-5-uniq-0129-00_04007-to-04012",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-04007_04012-5-uniq-0129-00_04007-to-04012",
+            "text": "【永远夏日的阳光欢庆 Baelz】IRyS&Baelz"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-04007_04012-5-uniq-0129-00_04012-to-04007",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-04007_04012-5-uniq-0129-00_04012-to-04007",
+            "text": "【永远夏日的阳光欢庆 Baelz】Baelz&IRyS"
+        }
+    },
+    {
         "id": "la-name_cv-live_dial_chr-04007_04012-to-04007",
         "data": {
             "id": "la-name_cv-live_dial_chr-04007_04012-to-04007",
@@ -46457,6 +47027,20 @@
         }
     },
     {
+        "id": "la-name_cv-live_dial_chr-04010_04012-5-uniq-0129-00_04010-to-04012",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-04010_04012-5-uniq-0129-00_04010-to-04012",
+            "text": "【永远夏日的阳光欢庆 Baelz】Kronii&Baelz"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-04010_04012-5-uniq-0129-00_04012-to-04010",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-04010_04012-5-uniq-0129-00_04012-to-04010",
+            "text": "【永远夏日的阳光欢庆 Baelz】Baelz&Kronii"
+        }
+    },
+    {
         "id": "la-name_cv-live_dial_chr-04010_04012-to-04010",
         "data": {
             "id": "la-name_cv-live_dial_chr-04010_04012-to-04010",
@@ -47042,6 +47626,69 @@
         "data": {
             "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0087-00_myself",
             "text": "【这款是我的首推！ Baelz】SP技能"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_00027-to-04012",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_00027-to-04012",
+            "text": "【永远夏日的阳光欢庆 Baelz】永远&Baelz"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_03004-to-04012",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_03004-to-04012",
+            "text": "【永远夏日的阳光欢庆 Baelz】Ollie&Baelz"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04007-to-04012",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04007-to-04012",
+            "text": "【永远夏日的阳光欢庆 Baelz】IRyS&Baelz"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04010-to-04012",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04010-to-04012",
+            "text": "【永远夏日的阳光欢庆 Baelz】Kronii&Baelz"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-00027",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-00027",
+            "text": "【永远夏日的阳光欢庆 Baelz】Baelz&永远"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-03004",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-03004",
+            "text": "【永远夏日的阳光欢庆 Baelz】Baelz&Ollie"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-04007",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-04007",
+            "text": "【永远夏日的阳光欢庆 Baelz】Baelz&IRyS"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-04010",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-04010",
+            "text": "【永远夏日的阳光欢庆 Baelz】Baelz&Kronii"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_myself",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_myself",
+            "text": "【永远夏日的阳光欢庆 Baelz】SP技能"
         }
     },
     {
@@ -53555,6 +54202,69 @@
         }
     },
     {
+        "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_00005-to-06003",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_00005-to-06003",
+            "text": "【Dazzling Private Meeting 莉莉华】心&莉莉华"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_00037-to-06003",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_00037-to-06003",
+            "text": "【Dazzling Private Meeting 莉莉华】小夜璃&莉莉华"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_03007-to-06003",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_03007-to-06003",
+            "text": "【Dazzling Private Meeting 莉莉华】Zeta&莉莉华"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-00005",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-00005",
+            "text": "【Dazzling Private Meeting 莉莉华】莉莉华&心"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-00037",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-00037",
+            "text": "【Dazzling Private Meeting 莉莉华】莉莉华&小夜璃"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-03007",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-03007",
+            "text": "【Dazzling Private Meeting 莉莉华】莉莉华&Zeta"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-06004",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-06004",
+            "text": "【Dazzling Private Meeting 莉莉华】莉莉华&螺钿"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06004-to-06003",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06004-to-06003",
+            "text": "【Dazzling Private Meeting 莉莉华】螺钿&莉莉华"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_myself",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_myself",
+            "text": "【Dazzling Private Meeting 莉莉华】SP技能"
+        }
+    },
+    {
         "id": "la-name_cv-live_dial_chr-06003_06003-to-00001",
         "data": {
             "id": "la-name_cv-live_dial_chr-06003_06003-to-00001",
@@ -54364,6 +55074,20 @@
         "data": {
             "id": "la-name_cv-live_dial_chr-06004_06003-5-uniq-0059-00_06003-to-06004",
             "text": "【深夜的片刻喘息，CEO的极限饭 莉莉华】莉莉华&螺钿"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-06004_06003-5-uniq-0128-00_06003-to-06004",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-06004_06003-5-uniq-0128-00_06003-to-06004",
+            "text": "【Dazzling Private Meeting 莉莉华】莉莉华&螺钿"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-06004_06003-5-uniq-0128-00_06004-to-06003",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-06004_06003-5-uniq-0128-00_06004-to-06003",
+            "text": "【Dazzling Private Meeting 莉莉华】螺钿&莉莉华"
         }
     },
     {
@@ -110598,6 +111322,55 @@
         }
     },
     {
+        "id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-detail",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-detail",
+            "text": "唔喔喔，动了动了～！吹着风好舒服啊～♪\n话说，这上面全是鸭子在转不觉得很好笑吗？穿着各种各样的衣服也超级可爱！\n嗳，话说啊，你喜欢哪个鸭子？嗯嗯，穿着看起来很暖的衣服～然后一头短发～……等，这说的是昴吗？！昴可不是鸭子啊！\n虽然今天的我确实是毛绒绒的很可爱啦……不是，你别这么大力点头啊！害我都不好意思了！何况我又不是鸭子！\n真是的～呵呵♪　算了，我确实也高兴啦，谢谢！我们之后也要玩个痛快哦！"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-get",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-get",
+            "text": "大家的应援可以解决一切困难！只要有你们的呼声，冷气根本不算什么啦～！"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-01",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-01",
+            "text": "不觉得这身衣服真～～的超可爱吗？！穿着也很舒适～简直棒棒棒棒棒棒呆了啦！"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-02",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-02",
+            "text": "咦？昴刚刚在说什么来着？抱歉，看到的什么都闪亮亮的，想说什么完全忘光光了耶。"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-03",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-03",
+            "text": "你愿意帮我拍骑在上面的样子啊～？！不过没关系吗？一定要抓牢了，别摔下去哦？"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-04",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-04",
+            "text": "怎么感觉旋转木马超级好玩啊？再玩一次，再玩一次，再玩一次——！！"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-05",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-05",
+            "text": "这趟下去了就该回了吧……啊，没有没有，还要继续玩哦——！所以……去哪儿？"
+        }
+    },
+    {
         "id": "la-text_cv-cmn_chr-00013_00013-5-uniq-0002-00_card-detail",
         "data": {
             "id": "la-text_cv-cmn_chr-00013_00013-5-uniq-0002-00_card-detail",
@@ -112359,6 +113132,55 @@
         "data": {
             "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0090-00_card-potential-05",
             "text": "欸？你要回帐篷休息？别啊别啊，我们一起堆沙堡嘛～！求求你啦～～～！"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-detail",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-detail",
+            "text": "哇啊～～这树好大！！彩灯也闪亮亮的，真的很有圣诞要素满载的感觉～♪\n在这里拍张照，发到网上肯定爆火！来，拍吧拍吧～\n……欸？我也要入镜吗……？不，这棵圣诞树的取景已经很好了吧？波尔卡入镜会挡到吧？\n哦、哦～～～？……你其实更想拍我……欸～这样啊……？\n那既然你都说到这个地步了～……嗯，好吧！要拍得可爱一点哦！可爱一点～！\n那要准备拍咯～？手肘是～？elbow～！膝盖是？knee～～！！"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-get",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-get",
+            "text": "哇啊～是雪啊～～！能让大自然也配合表演，这就是座长的本事！"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-01",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-01",
+            "text": "我是软绵绵耳廓狐哦♪　怎么样，是不是很想摸摸我的耳朵～？"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-02",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-02",
+            "text": "彩灯加上BGM……好完整的世界观啊！唔唔～～～真是陶醉！"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-03",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-03",
+            "text": "真的能盯着看一辈子……糟了，肚子饿了！要不我们还是去吃点什么吧……？"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-04",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-04",
+            "text": "我买了炸薯条哦～！我们分着吃吧～～～！来来来～～♪"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-05",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-05",
+            "text": "哎，哎，波尔卡呢～好想跟你再多玩一会儿啊～？……欸，可以吗？！好哇——！！"
         }
     },
     {
@@ -114175,6 +114997,55 @@
         }
     },
     {
+        "id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-detail",
+        "data": {
+            "id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-detail",
+            "text": "闪耀的太阳，蓝色的大海……热闹的水上运动！\n哼哼哼……哈、哈、哈——！怎么样？澳大利亚风格的圣诞节，你觉得好玩吗？！\n在炎热天气里举办的圣诞派对也很酷炫吧～？你有什么不明白的，或者遇到什么困难，可以随时拜托我哦！\n毕竟我可是炒热圣诞派对的气氛组组长，兼，实现大家愿望的圣树呢！\n好啦，闲聊就到这里，我们来干杯吧！\n要一起玩个尽兴哦！Cheeeeers！！"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-get",
+        "data": {
+            "id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-get",
+            "text": "我会拼尽全力，为大家带来混沌！这就是我送大家的圣诞礼物！"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-01",
+        "data": {
+            "id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-01",
+            "text": "简直就像圣诞树的妖精一样吧？圣诞派对的主角就决定是我啦☆"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-02",
+        "data": {
+            "id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-02",
+            "text": "天气不冷，也不会下雪！这样的圣诞节也很混沌很棒不是吗～～～？！"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-03",
+        "data": {
+            "id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-03",
+            "text": "来吧，到窗边来！一起来享受海景吧！"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-04",
+        "data": {
+            "id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-04",
+            "text": "你戴上这副眼镜看看嘛～～～～～！绝对好看的！快点快点～～～！！"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-05",
+        "data": {
+            "id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-05",
+            "text": "我们两个人偷偷溜出去，到沙滩散步好不好？当然，要瞒着大家……嘻嘻！"
+        }
+    },
+    {
         "id": "la-text_cv-cmn_chr-04013_04013-5-uniq-0052-00_card-detail",
         "data": {
             "id": "la-text_cv-cmn_chr-04013_04013-5-uniq-0052-00_card-detail",
@@ -114910,6 +115781,55 @@
         }
     },
     {
+        "id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-detail",
+        "data": {
+            "id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-detail",
+            "text": "哈～感觉活过来了～♪　这个季节，暖暖的饮料简直就是居家必备！\n……话说不觉得运气超好吗？没想到今天店里人这么少～！\n我之前就一直想来这家咖啡馆了。很少有视野这么好的地方嘛♪　夜景真的好漂亮哦～～～！感觉心情也变得浪漫起来……♪\n……话说，你呀～！盯着莉莉华的脸看太久啦……别人是看夜景，你这完全就是为莉莉华而陶醉嘛，嘿嘿……♪\n……咦，我嘴边沾到东西了？讨厌啦～真是的，这种事要早点说呀～！！"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-get",
+        "data": {
+            "id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-get",
+            "text": "多亏大家，莉莉华的心暖烘烘的♪　根本就不怕冬天啦！"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-01",
+        "data": {
+            "id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-01",
+            "text": "这一身就是精明女强人的感觉♪　是不是很衬莉莉华呀？！"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-02",
+        "data": {
+            "id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-02",
+            "text": "这里能看到的所～有大楼，都是一条有限公司的产业哦～♪　才怪，怎么可能嘛！"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-03",
+        "data": {
+            "id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-03",
+            "text": "你的手怎么这么冰？要莉莉华紧～紧地握住你的手，帮你暖一暖吗？"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-04",
+        "data": {
+            "id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-04",
+            "text": "你是不是有话要对莉莉华说呀？我觉得这里就是最佳场景哦……？"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-05",
+        "data": {
+            "id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-05",
+            "text": "最喜欢你了……欸？我什么都没说啊。啊～好冷哦～～♪"
+        }
+    },
+    {
         "id": "la-text_cv-cmn_chr-06004_06004-5-uniq-0060-00_card-detail",
         "data": {
             "id": "la-text_cv-cmn_chr-06004_06004-5-uniq-0060-00_card-detail",
@@ -115425,6 +116345,20 @@
         "data": {
             "id": "la-text_cv-live_cmn_chr-00012_00012-5-uniq-0062-00_start-card",
             "text": "最棒的夏天就要开始！开始！开始了鸭！！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_cmn_chr-00012_00012-5-uniq-0126-00_skill-card",
+        "data": {
+            "id": "la-text_cv-live_cmn_chr-00012_00012-5-uniq-0126-00_skill-card",
+            "text": "天冷的时候更要热情满溢！！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_cmn_chr-00012_00012-5-uniq-0126-00_start-card",
+        "data": {
+            "id": "la-text_cv-live_cmn_chr-00012_00012-5-uniq-0126-00_start-card",
+            "text": "大家好哇——！冬天也充满活力，大空～～～～昴！"
         }
     },
     {
@@ -116167,6 +117101,20 @@
         "data": {
             "id": "la-text_cv-live_cmn_chr-00034_00034-5-uniq-0090-00_start-card",
             "text": "就算大风大浪来了，波尔卡也不会输！去闹它个天翻地覆咯～！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_cmn_chr-00034_00034-5-uniq-0127-00_skill-card",
+        "data": {
+            "id": "la-text_cv-live_cmn_chr-00034_00034-5-uniq-0127-00_skill-card",
+            "text": "Merry Climaaaax！！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_cmn_chr-00034_00034-5-uniq-0127-00_start-card",
+        "data": {
+            "id": "la-text_cv-live_cmn_chr-00034_00034-5-uniq-0127-00_start-card",
+            "text": "白色耳廓狐表演秀～！冬天的传说就从这里开始！"
         }
     },
     {
@@ -116954,6 +117902,20 @@
         }
     },
     {
+        "id": "la-text_cv-live_cmn_chr-04012_04012-5-uniq-0129-00_skill-card",
+        "data": {
+            "id": "la-text_cv-live_cmn_chr-04012_04012-5-uniq-0129-00_skill-card",
+            "text": "Holy night dance fever！！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_cmn_chr-04012_04012-5-uniq-0129-00_start-card",
+        "data": {
+            "id": "la-text_cv-live_cmn_chr-04012_04012-5-uniq-0129-00_start-card",
+            "text": "表演要开场了！请大家看这棵树～～～！！"
+        }
+    },
+    {
         "id": "la-text_cv-live_cmn_chr-04012_myself-001",
         "data": {
             "id": "la-text_cv-live_cmn_chr-04012_myself-001",
@@ -117259,6 +118221,20 @@
         "data": {
             "id": "la-text_cv-live_cmn_chr-06003_06003-5-uniq-0091-00_start-card",
             "text": "跟莉莉华一起，用天才的方式享受这片海吧！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_cmn_chr-06003_06003-5-uniq-0128-00_skill-card",
+        "data": {
+            "id": "la-text_cv-live_cmn_chr-06003_06003-5-uniq-0128-00_skill-card",
+            "text": "就算天气很冷，也要Kawaii！Positive！Genius！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_cmn_chr-06003_06003-5-uniq-0128-00_start-card",
+        "data": {
+            "id": "la-text_cv-live_cmn_chr-06003_06003-5-uniq-0128-00_start-card",
+            "text": "我想把冬天吹飞，让这里变成盛夏～！耶——！"
         }
     },
     {
@@ -117959,6 +118935,20 @@
         "data": {
             "id": "la-text_cv-live_dial_chr-00001_00032-to-00001",
             "text": "我也是！一起留下一大堆美好回忆吧！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00001_00034-5-uniq-0127-00_00001-to-00034",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00001_00034-5-uniq-0127-00_00001-to-00034",
+            "text": "你的包包里装了什么呀～？"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00001_00034-5-uniq-0127-00_00034-to-00001",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00001_00034-5-uniq-0127-00_00034-to-00001",
+            "text": "心生蓓蕾……？抱歉，可以解释一下吗？"
         }
     },
     {
@@ -119593,6 +120583,20 @@
         }
     },
     {
+        "id": "la-text_cv-live_dial_chr-00004_00012-5-uniq-0126-00_00004-to-00012",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00004_00012-5-uniq-0126-00_00004-to-00012",
+            "text": "可爱的小鸭子♡　来跟亚绮罗森一起跳舞吧～？"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00004_00012-5-uniq-0126-00_00012-to-00004",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00004_00012-5-uniq-0126-00_00012-to-00004",
+            "text": "呵呵♪　请大家尽情欣赏热情与治愈的舞台♡"
+        }
+    },
+    {
         "id": "la-text_cv-live_dial_chr-00004_00012-to-00004",
         "data": {
             "id": "la-text_cv-live_dial_chr-00004_00012-to-00004",
@@ -120699,6 +121703,20 @@
         }
     },
     {
+        "id": "la-text_cv-live_dial_chr-00005_06003-5-uniq-0128-00_00005-to-06003",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00005_06003-5-uniq-0128-00_00005-to-06003",
+            "text": "莉莉华！！我想表现出更强的一体感！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00005_06003-5-uniq-0128-00_06003-to-00005",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00005_06003-5-uniq-0128-00_06003-to-00005",
+            "text": "好强大的妄想力……不愧是莉莉华！"
+        }
+    },
+    {
         "id": "la-text_cv-live_dial_chr-00005_06003-to-00005",
         "data": {
             "id": "la-text_cv-live_dial_chr-00005_06003-to-00005",
@@ -121452,6 +122470,20 @@
         "data": {
             "id": "la-text_cv-live_dial_chr-00006_00032-to-00006",
             "text": "KonKon！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00006_00034-5-uniq-0127-00_00006-to-00034",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00006_00034-5-uniq-0127-00_00006-to-00034",
+            "text": "白白软软的耳朵……真想好生揉搓一番啊～♪"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00006_00034-5-uniq-0127-00_00034-to-00006",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00006_00034-5-uniq-0127-00_00034-to-00006",
+            "text": "啊哈哈！辣妹波波真超不妙的～～！"
         }
     },
     {
@@ -124420,6 +125452,69 @@
         "data": {
             "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0062-00_myself",
             "text": "大家都来一起玩啊、闹啊……跟昴一起放声大笑着享受夏天吧！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00004-to-00012",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00004-to-00012",
+            "text": "好哇～～！让大家见识最棒的舞步咻吧～！！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00004",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00004",
+            "text": "我们的表现力可以把寒气吹飞哦～～！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00016",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00016",
+            "text": "猫又桑～？！可以不要再揉我帽子上的球球了吗～？！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00031",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00031",
+            "text": "这身衣服真的超暖和啊！！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00035",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00035",
+            "text": "拉普拉斯，你干嘛一脸坏笑啊！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00016-to-00012",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00016-to-00012",
+            "text": "这样一想，还怪不好意思的耶……！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00031-to-00012",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00031-to-00012",
+            "text": "欸？昴是被当成什么宠物了吗？"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00035-to-00012",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00035-to-00012",
+            "text": "不不不不不，你戴完绝对会开洞的吧！！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_myself",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_myself",
+            "text": "大家的应援可以解决一切困难！只要有你们的呼声，冷气根本不算什么啦～！"
         }
     },
     {
@@ -127958,6 +129053,20 @@
         }
     },
     {
+        "id": "la-text_cv-live_dial_chr-00016_00012-5-uniq-0126-00_00012-to-00016",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00016_00012-5-uniq-0126-00_00012-to-00016",
+            "text": "是要我多摸几下的意思吧～？了解～"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00016_00012-5-uniq-0126-00_00016-to-00012",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00016_00012-5-uniq-0126-00_00016-to-00012",
+            "text": "你戴着这顶帽子，不就好像昴友在保护你一样吗？"
+        }
+    },
+    {
         "id": "la-text_cv-live_dial_chr-00016_00012-to-00016",
         "data": {
             "id": "la-text_cv-live_dial_chr-00016_00012-to-00016",
@@ -130321,6 +131430,20 @@
         "data": {
             "id": "la-text_cv-live_dial_chr-00018_00032-to-00018",
             "text": "真的欸——好漂酿！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00018_00034-5-uniq-0127-00_00018-to-00034",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00018_00034-5-uniq-0127-00_00018-to-00034",
+            "text": "哇啊～♪　好想一把抓住你的围巾，狠狠扯过来哦♪"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00018_00034-5-uniq-0127-00_00034-to-00018",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00018_00034-5-uniq-0127-00_00034-to-00018",
+            "text": "嗯，超级可爱！你一直很在意也很可爱♪"
         }
     },
     {
@@ -135959,6 +137082,20 @@
         }
     },
     {
+        "id": "la-text_cv-live_dial_chr-00027_04012-5-uniq-0129-00_00027-to-04012",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00027_04012-5-uniq-0129-00_00027-to-04012",
+            "text": "看着Bae跳舞，我也兴奋起来了！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00027_04012-5-uniq-0129-00_04012-to-00027",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00027_04012-5-uniq-0129-00_04012-to-00027",
+            "text": "哈哈哈！你穿成这样这么说，看了真的会笑场耶。"
+        }
+    },
+    {
         "id": "la-text_cv-live_dial_chr-00027_04012-to-00027",
         "data": {
             "id": "la-text_cv-live_dial_chr-00027_04012-to-00027",
@@ -138045,6 +139182,20 @@
         }
     },
     {
+        "id": "la-text_cv-live_dial_chr-00031_00012-5-uniq-0126-00_00012-to-00031",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00031_00012-5-uniq-0126-00_00012-to-00031",
+            "text": "要不要用音音的怀抱让你更温暖一点呢～？"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00031_00012-5-uniq-0126-00_00031-to-00012",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00031_00012-5-uniq-0126-00_00031-to-00012",
+            "text": "昴前辈这身衣服太可爱了吧～！好想揉揉搓搓哦～！"
+        }
+    },
+    {
         "id": "la-text_cv-live_dial_chr-00031_00012-to-00031",
         "data": {
             "id": "la-text_cv-live_dial_chr-00031_00012-to-00031",
@@ -139536,6 +140687,20 @@
         }
     },
     {
+        "id": "la-text_cv-live_dial_chr-00032_00034-5-uniq-0127-00_00032-to-00034",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00032_00034-5-uniq-0127-00_00032-to-00034",
+            "text": "大家～尾丸丸说她要摆100个辣妹姿势给我们看哦♪"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00032_00034-5-uniq-0127-00_00034-to-00032",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00032_00034-5-uniq-0127-00_00034-to-00032",
+            "text": "啊哈哈哈！什么白毛界，第一次听说欸！"
+        }
+    },
+    {
         "id": "la-text_cv-live_dial_chr-00032_00034-to-00032",
         "data": {
             "id": "la-text_cv-live_dial_chr-00032_00034-to-00032",
@@ -140107,6 +141272,69 @@
         "data": {
             "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0090-00_myself",
             "text": "别让发动机熄火！名为演出的汪洋大海，你们要一直享受下去～！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00001-to-00034",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00001-to-00034",
+            "text": "嗯～大概是对空公主的爱吧……闪亮♪"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00006-to-00034",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00006-to-00034",
+            "text": "啊哈哈！这句话我也原路送还给你～～～！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00018-to-00034",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00018-to-00034",
+            "text": "不要用可爱的语调说这么恐怖的话好吗，彗……"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00032-to-00034",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00032-to-00034",
+            "text": "不要突然发难啊？！好歹减一半吧……！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00001",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00001",
+            "text": "波尔卡戴贝雷帽的样子，是不是让大家都心生“蓓蕾”呀～？说笑啦！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00006",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00006",
+            "text": "来一份辣妹波尔卡如何啊？超来劲～～～♪"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00018",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00018",
+            "text": "欸？这身衣服是适合我的吧？没问题吧……？"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00032",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00032",
+            "text": "白毛界的王座，就由我白毛耳廓狐大人收下了！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_myself",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_myself",
+            "text": "哇啊～是雪啊～～！能让大自然也配合表演，这就是座长的本事！"
         }
     },
     {
@@ -140800,6 +142028,20 @@
         "data": {
             "id": "la-text_cv-live_dial_chr-00035_00011-to-00035",
             "text": "吾辈又不会摔倒！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00035_00012-5-uniq-0126-00_00012-to-00035",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00035_00012-5-uniq-0126-00_00012-to-00035",
+            "text": "没有啦～只是觉得前辈这身衣服很可爱而已啦。"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00035_00012-5-uniq-0126-00_00035-to-00012",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00035_00012-5-uniq-0126-00_00035-to-00012",
+            "text": "昴桑，吾辈也可以戴一下你的帽子吗？"
         }
     },
     {
@@ -143460,6 +144702,20 @@
         "data": {
             "id": "la-text_cv-live_dial_chr-00037_06003-5-uniq-0091-00_06003-to-00037",
             "text": "欸……为什么？！这里是舞台耶？！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00037_06003-5-uniq-0128-00_00037-to-06003",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00037_06003-5-uniq-0128-00_00037-to-06003",
+            "text": "哦哦～～～！莉莉华今天看起来好有大人样啊♪"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00037_06003-5-uniq-0128-00_06003-to-00037",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00037_06003-5-uniq-0128-00_06003-to-00037",
+            "text": "等，穿迷你裙不能把腿抬那么高啊～～～！"
         }
     },
     {
@@ -147621,6 +148877,20 @@
         }
     },
     {
+        "id": "la-text_cv-live_dial_chr-03004_04012-5-uniq-0129-00_03004-to-04012",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-03004_04012-5-uniq-0129-00_03004-to-04012",
+            "text": "不好了！Bae被雪堆埋住了～～！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-03004_04012-5-uniq-0129-00_04012-to-03004",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-03004_04012-5-uniq-0129-00_04012-to-03004",
+            "text": "一定要从头到尾都吓得瑟瑟发抖哦～？！嘻嘻嘻嘻嘻！"
+        }
+    },
+    {
         "id": "la-text_cv-live_dial_chr-03004_04012-to-03004",
         "data": {
             "id": "la-text_cv-live_dial_chr-03004_04012-to-03004",
@@ -150313,6 +151583,20 @@
         "data": {
             "id": "la-text_cv-live_dial_chr-03007_06002-to-03007",
             "text": "大点声，大点声～♪"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-03007_06003-5-uniq-0128-00_03007-to-06003",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-03007_06003-5-uniq-0128-00_03007-to-06003",
+            "text": "莉莉酱的衣服好像大姐姐，好可爱～♪"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-03007_06003-5-uniq-0128-00_06003-to-03007",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-03007_06003-5-uniq-0128-00_06003-to-03007",
+            "text": "那可不好了！要Zeta来帮你吹吹暖吗？！"
         }
     },
     {
@@ -155643,6 +156927,20 @@
         }
     },
     {
+        "id": "la-text_cv-live_dial_chr-04007_04012-5-uniq-0129-00_04007-to-04012",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-04007_04012-5-uniq-0129-00_04007-to-04012",
+            "text": "感觉有人穿成这样，是自愿当碰头的地标啊～♪"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-04007_04012-5-uniq-0129-00_04012-to-04007",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-04007_04012-5-uniq-0129-00_04012-to-04007",
+            "text": "用歌声和舞蹈，让大家一起狂热！"
+        }
+    },
+    {
         "id": "la-text_cv-live_dial_chr-04007_04012-to-04007",
         "data": {
             "id": "la-text_cv-live_dial_chr-04007_04012-to-04007",
@@ -156420,6 +157718,20 @@
         }
     },
     {
+        "id": "la-text_cv-live_dial_chr-04010_04012-5-uniq-0129-00_04010-to-04012",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-04010_04012-5-uniq-0129-00_04010-to-04012",
+            "text": "我拿袜子过来了……Bae，可以挂你身上吗？"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-04010_04012-5-uniq-0129-00_04012-to-04010",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-04010_04012-5-uniq-0129-00_04012-to-04010",
+            "text": "哇哦……真是可靠又帅气，就像我一样♪"
+        }
+    },
+    {
         "id": "la-text_cv-live_dial_chr-04010_04012-to-04010",
         "data": {
             "id": "la-text_cv-live_dial_chr-04010_04012-to-04010",
@@ -157005,6 +158317,69 @@
         "data": {
             "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0087-00_myself",
             "text": "虽然穿泳衣很害羞……但演出真的好开心！我们还要更火热一点哦☆"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_00027-to-04012",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_00027-to-04012",
+            "text": "永远大人……！这句话对我来说就是最棒的圣诞礼物！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_03004-to-04012",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_03004-to-04012",
+            "text": "啊哈哈！都说了，这是帽子啦～！！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04007-to-04012",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04007-to-04012",
+            "text": "那你可要看好咯～？我可是一不注意就会到处乱跑的！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04010-to-04012",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04010-to-04012",
+            "text": "请挂请挂～！要系牢一点，别让它掉下去咯～？"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-00027",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-00027",
+            "text": "就用我的舞蹈，让大家神魂颠倒……认真☆"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-03004",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-03004",
+            "text": "邀请大家来体验混沌又恐怖的神圣之夜……！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-04007",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-04007",
+            "text": "万籁俱寂的平安夜，可不适合我们！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-04010",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-04010",
+            "text": "圣诞活跃气氛小队长就决定是我了吧！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_myself",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_myself",
+            "text": "我会拼尽全力，为大家带来混沌！这就是我送大家的圣诞礼物！"
         }
     },
     {
@@ -163518,6 +164893,69 @@
         }
     },
     {
+        "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_00005-to-06003",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_00005-to-06003",
+            "text": "好～！在会场的所有人，一起来玩挤馒头～～！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_00037-to-06003",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_00037-to-06003",
+            "text": "讨厌啦～！应该说今天“也”才对吧！小夜酱前辈！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_03007-to-06003",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_03007-to-06003",
+            "text": "你是在说，你“爱”我吗……？！莉莉华也是，莉莉华也爱你～♪"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-00005",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-00005",
+            "text": "肚子饿啦～……！啊，来吃想象中的火锅好了～♪"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-00037",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-00037",
+            "text": "动动手动动脚，来暖身子吧～！呀嚯～～～！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-03007",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-03007",
+            "text": "呜呜～～～手指好冰啊～～～……！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-06004",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-06004",
+            "text": "就算在冬天，莉莉螺钿也打得火热哦♡　你说是吧，螺钿酱～♪"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06004-to-06003",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06004-to-06003",
+            "text": "我在求雪啊，求雪！雪啊，下下来吧～！！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_myself",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_myself",
+            "text": "多亏大家，莉莉华的心暖烘烘的♪　根本就不怕冬天啦！"
+        }
+    },
+    {
         "id": "la-text_cv-live_dial_chr-06003_06003-to-00001",
         "data": {
             "id": "la-text_cv-live_dial_chr-06003_06003-to-00001",
@@ -164327,6 +165765,20 @@
         "data": {
             "id": "la-text_cv-live_dial_chr-06004_06003-5-uniq-0059-00_06003-to-06004",
             "text": "等我跳完松茸舞啦，莉莉～♪"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-06004_06003-5-uniq-0128-00_06003-to-06004",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-06004_06003-5-uniq-0128-00_06003-to-06004",
+            "text": "又在说这种话了～你喝醉了吗，莉莉～？"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-06004_06003-5-uniq-0128-00_06004-to-06003",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-06004_06003-5-uniq-0128-00_06004-to-06003",
+            "text": "等，莉莉？！你干嘛仰头望天，还两手举高高啊？"
         }
     },
     {
