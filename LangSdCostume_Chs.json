@@ -35,6 +35,13 @@
         }
     },
     {
+        "id": "la-sdcos-00001-uniq-0101-00",
+        "data": {
+            "id": "la-sdcos-00001-uniq-0101-00",
+            "text": "薰衣草甜雅俏丽"
+        }
+    },
+    {
         "id": "la-sdcos-00002-cmmn-0000-00",
         "data": {
             "id": "la-sdcos-00002-cmmn-0000-00",
@@ -403,6 +410,13 @@
         "data": {
             "id": "la-sdcos-00013-uniq-0002-00",
             "text": "优雅芬芳"
+        }
+    },
+    {
+        "id": "la-sdcos-00013-uniq-0102-00",
+        "data": {
+            "id": "la-sdcos-00013-uniq-0102-00",
+            "text": "薰衣草优雅温婉"
         }
     },
     {
@@ -1285,6 +1299,13 @@
         "data": {
             "id": "la-sdcos-00039-uniq-0032-00",
             "text": "穿行乡间之牡丹"
+        }
+    },
+    {
+        "id": "la-sdcos-00039-uniq-0103-00",
+        "data": {
+            "id": "la-sdcos-00039-uniq-0103-00",
+            "text": "薰衣草俏皮活泼"
         }
     },
     {

@@ -1,5 +1,12 @@
 [
     {
+        "id": "la-mission_grp-anniv_half_comingup-261225",
+        "data": {
+            "id": "la-mission_grp-anniv_half_comingup-261225",
+            "text": "预热半周年纪念任务"
+        }
+    },
+    {
         "id": "la-mission_grp-area03-release-260929",
         "data": {
             "id": "la-mission_grp-area03-release-260929",
@@ -325,6 +332,27 @@
         "id": "la-mission_grp-missionpass-261201-weekly",
         "data": {
             "id": "la-mission_grp-missionpass-261201-weekly",
+            "text": "每周任务"
+        }
+    },
+    {
+        "id": "la-mission_grp-missionpass-270101-daily",
+        "data": {
+            "id": "la-mission_grp-missionpass-270101-daily",
+            "text": "每日任务"
+        }
+    },
+    {
+        "id": "la-mission_grp-missionpass-270101-season",
+        "data": {
+            "id": "la-mission_grp-missionpass-270101-season",
+            "text": "季度任务"
+        }
+    },
+    {
+        "id": "la-mission_grp-missionpass-270101-weekly",
+        "data": {
+            "id": "la-mission_grp-missionpass-270101-weekly",
             "text": "每周任务"
         }
     },

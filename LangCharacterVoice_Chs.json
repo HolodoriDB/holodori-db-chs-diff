@@ -55,6 +55,54 @@
         }
     },
     {
+        "id": "la-name_cv-cmn_chr-00001_00001-5-uniq-0101-00_card-detail",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00001_00001-5-uniq-0101-00_card-detail",
+            "text": "【相携奔赴梦想 空】聊天"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00001_00001-5-uniq-0101-00_card-get",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00001_00001-5-uniq-0101-00_card-get"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00001_00001-5-uniq-0101-00_card-potential-01",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00001_00001-5-uniq-0101-00_card-potential-01",
+            "text": "【相携奔赴梦想 空】绽放1"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00001_00001-5-uniq-0101-00_card-potential-02",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00001_00001-5-uniq-0101-00_card-potential-02",
+            "text": "【相携奔赴梦想 空】绽放2"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00001_00001-5-uniq-0101-00_card-potential-03",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00001_00001-5-uniq-0101-00_card-potential-03",
+            "text": "【相携奔赴梦想 空】绽放3"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00001_00001-5-uniq-0101-00_card-potential-04",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00001_00001-5-uniq-0101-00_card-potential-04",
+            "text": "【相携奔赴梦想 空】绽放4"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00001_00001-5-uniq-0101-00_card-potential-05",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00001_00001-5-uniq-0101-00_card-potential-05",
+            "text": "【相携奔赴梦想 空】绽放5"
+        }
+    },
+    {
         "id": "la-name_cv-cmn_chr-00002_00002-5-uniq-0001-00_card-detail",
         "data": {
             "id": "la-name_cv-cmn_chr-00002_00002-5-uniq-0001-00_card-detail",
@@ -820,6 +868,54 @@
         "data": {
             "id": "la-name_cv-cmn_chr-00013_00013-5-uniq-0002-00_card-potential-05",
             "text": "【怒放的一心之花 AZKi】 绽放5"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00013_00013-5-uniq-0102-00_card-detail",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00013_00013-5-uniq-0102-00_card-detail",
+            "text": "【融化心房的治愈歌姬 AZKi】聊天"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00013_00013-5-uniq-0102-00_card-get",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00013_00013-5-uniq-0102-00_card-get"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00013_00013-5-uniq-0102-00_card-potential-01",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00013_00013-5-uniq-0102-00_card-potential-01",
+            "text": "【融化心房的治愈歌姬 AZKi】绽放1"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00013_00013-5-uniq-0102-00_card-potential-02",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00013_00013-5-uniq-0102-00_card-potential-02",
+            "text": "【融化心房的治愈歌姬 AZKi】绽放2"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00013_00013-5-uniq-0102-00_card-potential-03",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00013_00013-5-uniq-0102-00_card-potential-03",
+            "text": "【融化心房的治愈歌姬 AZKi】绽放3"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00013_00013-5-uniq-0102-00_card-potential-04",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00013_00013-5-uniq-0102-00_card-potential-04",
+            "text": "【融化心房的治愈歌姬 AZKi】绽放4"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00013_00013-5-uniq-0102-00_card-potential-05",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00013_00013-5-uniq-0102-00_card-potential-05",
+            "text": "【融化心房的治愈歌姬 AZKi】绽放5"
         }
     },
     {
@@ -2932,6 +3028,54 @@
         "data": {
             "id": "la-name_cv-cmn_chr-00039_00039-5-uniq-0032-00_card-potential-05",
             "text": "【竹林铿锵！一刀两断 伊吕波】 绽放5"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00039_00039-5-uniq-0103-00_card-detail",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00039_00039-5-uniq-0103-00_card-detail",
+            "text": "【传递笑容的多彩舞步 伊吕波】聊天"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00039_00039-5-uniq-0103-00_card-get",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00039_00039-5-uniq-0103-00_card-get"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00039_00039-5-uniq-0103-00_card-potential-01",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00039_00039-5-uniq-0103-00_card-potential-01",
+            "text": "【传递笑容的多彩舞步 伊吕波】绽放1"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00039_00039-5-uniq-0103-00_card-potential-02",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00039_00039-5-uniq-0103-00_card-potential-02",
+            "text": "【传递笑容的多彩舞步 伊吕波】绽放2"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00039_00039-5-uniq-0103-00_card-potential-03",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00039_00039-5-uniq-0103-00_card-potential-03",
+            "text": "【传递笑容的多彩舞步 伊吕波】绽放3"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00039_00039-5-uniq-0103-00_card-potential-04",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00039_00039-5-uniq-0103-00_card-potential-04",
+            "text": "【传递笑容的多彩舞步 伊吕波】绽放4"
+        }
+    },
+    {
+        "id": "la-name_cv-cmn_chr-00039_00039-5-uniq-0103-00_card-potential-05",
+        "data": {
+            "id": "la-name_cv-cmn_chr-00039_00039-5-uniq-0103-00_card-potential-05",
+            "text": "【传递笑容的多彩舞步 伊吕波】绽放5"
         }
     },
     {
@@ -5349,6 +5493,20 @@
         }
     },
     {
+        "id": "la-name_cv-live_cmn_chr-00001_00001-5-uniq-0101-00_skill-card",
+        "data": {
+            "id": "la-name_cv-live_cmn_chr-00001_00001-5-uniq-0101-00_skill-card",
+            "text": "【相携奔赴梦想 空】技能"
+        }
+    },
+    {
+        "id": "la-name_cv-live_cmn_chr-00001_00001-5-uniq-0101-00_start-card",
+        "data": {
+            "id": "la-name_cv-live_cmn_chr-00001_00001-5-uniq-0101-00_start-card",
+            "text": "【相携奔赴梦想 空】演出开始"
+        }
+    },
+    {
         "id": "la-name_cv-live_cmn_chr-00001_myself-001",
         "data": {
             "id": "la-name_cv-live_cmn_chr-00001_myself-001",
@@ -5696,6 +5854,20 @@
         "data": {
             "id": "la-name_cv-live_cmn_chr-00013_00013-5-uniq-0002-00_start-card",
             "text": "【怒放的一心之花 AZKi】 演出开始"
+        }
+    },
+    {
+        "id": "la-name_cv-live_cmn_chr-00013_00013-5-uniq-0102-00_skill-card",
+        "data": {
+            "id": "la-name_cv-live_cmn_chr-00013_00013-5-uniq-0102-00_skill-card",
+            "text": "【融化心房的治愈歌姬 AZKi】技能"
+        }
+    },
+    {
+        "id": "la-name_cv-live_cmn_chr-00013_00013-5-uniq-0102-00_start-card",
+        "data": {
+            "id": "la-name_cv-live_cmn_chr-00013_00013-5-uniq-0102-00_start-card",
+            "text": "【融化心房的治愈歌姬 AZKi】演出开始"
         }
     },
     {
@@ -6592,6 +6764,20 @@
         "data": {
             "id": "la-name_cv-live_cmn_chr-00039_00039-5-uniq-0032-00_start-card",
             "text": "【竹林铿锵！一刀两断 伊吕波】 演出开始"
+        }
+    },
+    {
+        "id": "la-name_cv-live_cmn_chr-00039_00039-5-uniq-0103-00_skill-card",
+        "data": {
+            "id": "la-name_cv-live_cmn_chr-00039_00039-5-uniq-0103-00_skill-card",
+            "text": "【传递笑容的多彩舞步 伊吕波】技能"
+        }
+    },
+    {
+        "id": "la-name_cv-live_cmn_chr-00039_00039-5-uniq-0103-00_start-card",
+        "data": {
+            "id": "la-name_cv-live_cmn_chr-00039_00039-5-uniq-0103-00_start-card",
+            "text": "【传递笑容的多彩舞步 伊吕波】演出开始"
         }
     },
     {
@@ -7680,6 +7866,41 @@
         }
     },
     {
+        "id": "la-name_cv-live_dial_chr-00001_00001-5-uniq-0101-00_00001-to-00013",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00001_00001-5-uniq-0101-00_00001-to-00013",
+            "text": "【相携奔赴梦想 空】空&AZKi"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00001_00001-5-uniq-0101-00_00001-to-00039",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00001_00001-5-uniq-0101-00_00001-to-00039",
+            "text": "【相携奔赴梦想 空】空&伊吕波"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00001_00001-5-uniq-0101-00_00013-to-00001",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00001_00001-5-uniq-0101-00_00013-to-00001",
+            "text": "【相携奔赴梦想 空】AZKi&空"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00001_00001-5-uniq-0101-00_00039-to-00001",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00001_00001-5-uniq-0101-00_00039-to-00001",
+            "text": "【相携奔赴梦想 空】伊吕波&空"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00001_00001-5-uniq-0101-00_myself",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00001_00001-5-uniq-0101-00_myself",
+            "text": "【相携奔赴梦想 空】SP技能"
+        }
+    },
+    {
         "id": "la-name_cv-live_dial_chr-00001_00001-to-00002",
         "data": {
             "id": "la-name_cv-live_dial_chr-00001_00001-to-00002",
@@ -8121,6 +8342,20 @@
         }
     },
     {
+        "id": "la-name_cv-live_dial_chr-00001_00013-5-uniq-0102-00_00001-to-00013",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00001_00013-5-uniq-0102-00_00001-to-00013",
+            "text": "【融化心房的治愈歌姬 AZKi】空&AZKi"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00001_00013-5-uniq-0102-00_00013-to-00001",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00001_00013-5-uniq-0102-00_00013-to-00001",
+            "text": "【融化心房的治愈歌姬 AZKi】AZKi&空"
+        }
+    },
+    {
         "id": "la-name_cv-live_dial_chr-00001_00013-to-00001",
         "data": {
             "id": "la-name_cv-live_dial_chr-00001_00013-to-00001",
@@ -8286,6 +8521,20 @@
         "data": {
             "id": "la-name_cv-live_dial_chr-00001_00037-to-00001",
             "text": "小夜璃&空"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00001_00039-5-uniq-0103-00_00001-to-00039",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00001_00039-5-uniq-0103-00_00001-to-00039",
+            "text": "【传递笑容的多彩舞步 伊吕波】空&伊吕波"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00001_00039-5-uniq-0103-00_00039-to-00001",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00001_00039-5-uniq-0103-00_00039-to-00001",
+            "text": "【传递笑容的多彩舞步 伊吕波】伊吕波&空"
         }
     },
     {
@@ -15604,6 +15853,20 @@
         }
     },
     {
+        "id": "la-name_cv-live_dial_chr-00013_00001-5-uniq-0101-00_00001-to-00013",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00013_00001-5-uniq-0101-00_00001-to-00013",
+            "text": "【相携奔赴梦想 空】空&AZKi"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00013_00001-5-uniq-0101-00_00013-to-00001",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00013_00001-5-uniq-0101-00_00013-to-00001",
+            "text": "【相携奔赴梦想 空】AZKi&空"
+        }
+    },
+    {
         "id": "la-name_cv-live_dial_chr-00013_00001-to-00013",
         "data": {
             "id": "la-name_cv-live_dial_chr-00013_00001-to-00013",
@@ -15706,6 +15969,41 @@
         "data": {
             "id": "la-name_cv-live_dial_chr-00013_00013-5-uniq-0002-00_myself",
             "text": "【怒放的一心之花 AZKi】 SP技能"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00013_00013-5-uniq-0102-00_00001-to-00013",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00013_00013-5-uniq-0102-00_00001-to-00013",
+            "text": "【融化心房的治愈歌姬 AZKi】空&AZKi"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00013_00013-5-uniq-0102-00_00013-to-00001",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00013_00013-5-uniq-0102-00_00013-to-00001",
+            "text": "【融化心房的治愈歌姬 AZKi】AZKi&空"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00013_00013-5-uniq-0102-00_00013-to-00039",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00013_00013-5-uniq-0102-00_00013-to-00039",
+            "text": "【融化心房的治愈歌姬 AZKi】AZKi&伊吕波"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00013_00013-5-uniq-0102-00_00039-to-00013",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00013_00013-5-uniq-0102-00_00039-to-00013",
+            "text": "【融化心房的治愈歌姬 AZKi】伊吕波&AZKi"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00013_00013-5-uniq-0102-00_myself",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00013_00013-5-uniq-0102-00_myself",
+            "text": "【融化心房的治愈歌姬 AZKi】SP技能"
         }
     },
     {
@@ -16252,6 +16550,20 @@
         "data": {
             "id": "la-name_cv-live_dial_chr-00013_00037-to-00013",
             "text": "小夜璃&AZKi"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00013_00039-5-uniq-0103-00_00013-to-00039",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00013_00039-5-uniq-0103-00_00013-to-00039",
+            "text": "【传递笑容的多彩舞步 伊吕波】AZKi&伊吕波"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00013_00039-5-uniq-0103-00_00039-to-00013",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00013_00039-5-uniq-0103-00_00039-to-00013",
+            "text": "【传递笑容的多彩舞步 伊吕波】伊吕波&AZKi"
         }
     },
     {
@@ -34049,6 +34361,20 @@
         }
     },
     {
+        "id": "la-name_cv-live_dial_chr-00039_00001-5-uniq-0101-00_00001-to-00039",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00039_00001-5-uniq-0101-00_00001-to-00039",
+            "text": "【相携奔赴梦想 空】空&伊吕波"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00039_00001-5-uniq-0101-00_00039-to-00001",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00039_00001-5-uniq-0101-00_00039-to-00001",
+            "text": "【相携奔赴梦想 空】伊吕波&空"
+        }
+    },
+    {
         "id": "la-name_cv-live_dial_chr-00039_00001-to-00039",
         "data": {
             "id": "la-name_cv-live_dial_chr-00039_00001-to-00039",
@@ -34109,6 +34435,20 @@
         "data": {
             "id": "la-name_cv-live_dial_chr-00039_00012-to-00039",
             "text": "昴&伊吕波"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00039_00013-5-uniq-0102-00_00013-to-00039",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00039_00013-5-uniq-0102-00_00013-to-00039",
+            "text": "【融化心房的治愈歌姬 AZKi】AZKi&伊吕波"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00039_00013-5-uniq-0102-00_00039-to-00013",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00039_00013-5-uniq-0102-00_00039-to-00013",
+            "text": "【融化心房的治愈歌姬 AZKi】伊吕波&AZKi"
         }
     },
     {
@@ -34312,6 +34652,41 @@
         "data": {
             "id": "la-name_cv-live_dial_chr-00039_00039-5-uniq-0032-00_myself",
             "text": "【竹林铿锵！一刀两断 伊吕波】 SP技能"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00039_00039-5-uniq-0103-00_00001-to-00039",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00039_00039-5-uniq-0103-00_00001-to-00039",
+            "text": "【传递笑容的多彩舞步 伊吕波】空&伊吕波"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00039_00039-5-uniq-0103-00_00013-to-00039",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00039_00039-5-uniq-0103-00_00013-to-00039",
+            "text": "【传递笑容的多彩舞步 伊吕波】AZKi&伊吕波"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00039_00039-5-uniq-0103-00_00039-to-00001",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00039_00039-5-uniq-0103-00_00039-to-00001",
+            "text": "【传递笑容的多彩舞步 伊吕波】伊吕波&空"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00039_00039-5-uniq-0103-00_00039-to-00013",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00039_00039-5-uniq-0103-00_00039-to-00013",
+            "text": "【传递笑容的多彩舞步 伊吕波】伊吕波&AZKi"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00039_00039-5-uniq-0103-00_myself",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00039_00039-5-uniq-0103-00_myself",
+            "text": "【传递笑容的多彩舞步 伊吕波】SP技能"
         }
     },
     {
@@ -110636,6 +111011,55 @@
         }
     },
     {
+        "id": "la-text_cv-cmn_chr-00001_00001-5-uniq-0101-00_card-detail",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00001_00001-5-uniq-0101-00_card-detail",
+            "text": "大家～我们的歌怎么样啊～～～？嘿嘿，我站在移动舞台上唱给大家听了哦♪\n谢谢大家拼命应援AZKi亲、伊吕波酱、还有我～～～！\n……欸？这身衣服很可爱？\n嘿嘿，对吧对吧！我也很喜欢这身衣服哦～淡淡的薰衣草色特别漂亮～♪\n啊，稍微等一下。我转个圈，让大家看看全身……瞧～！\n……哦哟哟！嘿嘿，刚才舞台晃了一下，吓了我一跳。\n那么准备演唱下一首歌曲吧！准备好了吗～？要唱咯～！"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00001_00001-5-uniq-0101-00_card-get",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00001_00001-5-uniq-0101-00_card-get",
+            "text": "大家的笑容，还有开遍整个会场的缤纷花朵……\n我永～远都不会忘记的！"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00001_00001-5-uniq-0101-00_card-potential-01",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00001_00001-5-uniq-0101-00_card-potential-01",
+            "text": "你看你看，这条披巾里面也是薰衣草色哦？很厉害吧～♪"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00001_00001-5-uniq-0101-00_card-potential-02",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00001_00001-5-uniq-0101-00_card-potential-02",
+            "text": "呀嗬～♪　啊，我还没碰到那边的客人呢！！快把移动舞台倒回去呀～！"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00001_00001-5-uniq-0101-00_card-potential-03",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00001_00001-5-uniq-0101-00_card-potential-03",
+            "text": "我说“Nun Nun”，你们也要用“Nun Nun”回应我哦～？Nun Nun！！！嗯，答得很好～♪"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00001_00001-5-uniq-0101-00_card-potential-04",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00001_00001-5-uniq-0101-00_card-potential-04",
+            "text": "每唱完一首歌，跟大家一起的时光就会变少一点……这么一想，有点寂寞啊。"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00001_00001-5-uniq-0101-00_card-potential-05",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00001_00001-5-uniq-0101-00_card-potential-05",
+            "text": "没有时间落寞了对吧！来，笑容满开☆　我们要一直笑着体验到最后～！"
+        }
+    },
+    {
         "id": "la-text_cv-cmn_chr-00002_00002-5-uniq-0001-00_card-detail",
         "data": {
             "id": "la-text_cv-cmn_chr-00002_00002-5-uniq-0001-00_card-detail",
@@ -111417,6 +111841,55 @@
         "data": {
             "id": "la-text_cv-cmn_chr-00013_00013-5-uniq-0002-00_card-potential-05",
             "text": "真的很感谢大家一直以来的支持！我们以后也一起创造美丽的世界吧♪"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00013_00013-5-uniq-0102-00_card-detail",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00013_00013-5-uniq-0102-00_card-detail",
+            "text": "谢谢大家来看我们的演出～♪\n能在这么华丽的舞台上用尽全力唱歌，我真的好高兴！\n……欸？我今天比平时还要清纯？欸～真的吗～？\n但如果看起来真的是这样……大概是我身上这套漂亮衣服的功劳吧？\n呵呵呵……♪　那么那么，我们该唱下一首歌了！\n空酱，伊吕波酱，还有我，我们还会满怀心意地给大家带来很多歌曲，请务必要享受到最后一刻哦☆"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00013_00013-5-uniq-0102-00_card-get",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00013_00013-5-uniq-0102-00_card-get",
+            "text": "闭上眼睛就能看到美丽的花朵……\n呵呵，是我和大家的共同回忆呢♪"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00013_00013-5-uniq-0102-00_card-potential-01",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00013_00013-5-uniq-0102-00_card-potential-01",
+            "text": "这身衣服的配色也很不错～你觉得薰衣草AZKi怎么样呀？说笑啦♪"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00013_00013-5-uniq-0102-00_card-potential-02",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00013_00013-5-uniq-0102-00_card-potential-02",
+            "text": "哇，这个气球好可爱～♪　是心形耶，心形！捡回去吧～♪"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00013_00013-5-uniq-0102-00_card-potential-03",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00013_00013-5-uniq-0102-00_card-potential-03",
+            "text": "哎？想看我抛媚眼吗？真是的～拿你没办法～……嘿☆"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00013_00013-5-uniq-0102-00_card-potential-04",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00013_00013-5-uniq-0102-00_card-potential-04",
+            "text": "演出也到了压轴时刻！大家，都还能坚持吗～？觉得“当然可以”的人，把手举起来～！"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00013_00013-5-uniq-0102-00_card-potential-05",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00013_00013-5-uniq-0102-00_card-potential-05",
+            "text": "能让大家的脸上都绽开笑容之花，是我最高兴的事！下次还来听我们唱歌哦♪"
         }
     },
     {
@@ -113573,6 +114046,55 @@
         "data": {
             "id": "la-text_cv-cmn_chr-00039_00039-5-uniq-0032-00_card-potential-05",
             "text": "风真可以小睡一会儿吗……？睡着期间，风真背后就拜托你了是也～……"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00039_00039-5-uniq-0103-00_card-detail",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00039_00039-5-uniq-0103-00_card-detail",
+            "text": "诸位，都玩得尽兴吗～？！\n风真也在舞台侧边看了表演，空前辈和AZKi亲在舞台上，简直就像绽放的花朵一样可爱，真是太棒了～～～！\n想到自己竟然有一天能跟一直关注着、向往着的人们站在同一个舞台上……\n啊啊～风真真的好幸福啊～呜……\n不行，不能哭！现在风真也和她们两位一样是偶像了！\n我也不能落后，也要给诸位带来能让大家笑容怒放的表演是也～！\nLet's 铿锵铿锵♪"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00039_00039-5-uniq-0103-00_card-get",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00039_00039-5-uniq-0103-00_card-get",
+            "text": "嘿嘿，诸位的应援，反倒让风真脸上绽开笑容了是也……♪"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00039_00039-5-uniq-0103-00_card-potential-01",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00039_00039-5-uniq-0103-00_card-potential-01",
+            "text": "这身服装！是跟空前辈和AZKi亲同款的哦～薰衣草的颜色真的好漂亮是也～♪"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00039_00039-5-uniq-0103-00_card-potential-02",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00039_00039-5-uniq-0103-00_card-potential-02",
+            "text": "喝！咄！这就是风真全力全开的表演～！耶～☆"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00039_00039-5-uniq-0103-00_card-potential-03",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00039_00039-5-uniq-0103-00_card-potential-03",
+            "text": "风真的舞台怎么样啊～？……什么“可爱”啊“清纯”的，说得也太过头了吧？！"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00039_00039-5-uniq-0103-00_card-potential-04",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00039_00039-5-uniq-0103-00_card-potential-04",
+            "text": "后面还有我们三个人一起唱的歌，大家要等着哦～！虽然会紧张……但风真会加油是也！"
+        }
+    },
+    {
+        "id": "la-text_cv-cmn_chr-00039_00039-5-uniq-0103-00_card-potential-05",
+        "data": {
+            "id": "la-text_cv-cmn_chr-00039_00039-5-uniq-0103-00_card-potential-05",
+            "text": "嗯～！好开心啊～！诸位，谢谢大家露出满分的笑容～～♪"
         }
     },
     {
@@ -116040,6 +116562,20 @@
         }
     },
     {
+        "id": "la-text_cv-live_cmn_chr-00001_00001-5-uniq-0101-00_skill-card",
+        "data": {
+            "id": "la-text_cv-live_cmn_chr-00001_00001-5-uniq-0101-00_skill-card",
+            "text": "薰衣草是幸福的颜色♪"
+        }
+    },
+    {
+        "id": "la-text_cv-live_cmn_chr-00001_00001-5-uniq-0101-00_start-card",
+        "data": {
+            "id": "la-text_cv-live_cmn_chr-00001_00001-5-uniq-0101-00_start-card",
+            "text": "大家一起热热闹闹的，让会场繁花盛开吧～！"
+        }
+    },
+    {
         "id": "la-text_cv-live_cmn_chr-00001_myself-001",
         "data": {
             "id": "la-text_cv-live_cmn_chr-00001_myself-001",
@@ -116387,6 +116923,20 @@
         "data": {
             "id": "la-text_cv-live_cmn_chr-00013_00013-5-uniq-0002-00_start-card",
             "text": "让我们一起来走这条路吧"
+        }
+    },
+    {
+        "id": "la-text_cv-live_cmn_chr-00013_00013-5-uniq-0102-00_skill-card",
+        "data": {
+            "id": "la-text_cv-live_cmn_chr-00013_00013-5-uniq-0102-00_skill-card",
+            "text": "薰衣草，排排站～！说笑啦♪"
+        }
+    },
+    {
+        "id": "la-text_cv-live_cmn_chr-00013_00013-5-uniq-0102-00_start-card",
+        "data": {
+            "id": "la-text_cv-live_cmn_chr-00013_00013-5-uniq-0102-00_start-card",
+            "text": "我们一起，去欣赏大家在整个会场中绽放笑容的美景吧！"
         }
     },
     {
@@ -117283,6 +117833,20 @@
         "data": {
             "id": "la-text_cv-live_cmn_chr-00039_00039-5-uniq-0032-00_start-card",
             "text": "多吃蔬菜，活力无限是也——！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_cmn_chr-00039_00039-5-uniq-0103-00_skill-card",
+        "data": {
+            "id": "la-text_cv-live_cmn_chr-00039_00039-5-uniq-0103-00_skill-card",
+            "text": "花和武士，皆风雅！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_cmn_chr-00039_00039-5-uniq-0103-00_start-card",
+        "data": {
+            "id": "la-text_cv-live_cmn_chr-00039_00039-5-uniq-0103-00_start-card",
+            "text": "为了让诸位绽开满面笑容……风真，出阵！"
         }
     },
     {
@@ -118371,6 +118935,41 @@
         }
     },
     {
+        "id": "la-text_cv-live_dial_chr-00001_00001-5-uniq-0101-00_00001-to-00013",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00001_00001-5-uniq-0101-00_00001-to-00013",
+            "text": "整个舞台都开满了花呀～♪　真好～♪"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00001_00001-5-uniq-0101-00_00001-to-00039",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00001_00001-5-uniq-0101-00_00001-to-00039",
+            "text": "伊吕波酱，我帮你把花插在头发上吧！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00001_00001-5-uniq-0101-00_00013-to-00001",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00001_00001-5-uniq-0101-00_00013-to-00001",
+            "text": "好美哦～好像好多花朵一起在开开心心地摇摆一样……♪"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00001_00001-5-uniq-0101-00_00039-to-00001",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00001_00001-5-uniq-0101-00_00039-to-00001",
+            "text": "欸～你突然这么说我会害羞啦～"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00001_00001-5-uniq-0101-00_myself",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00001_00001-5-uniq-0101-00_myself",
+            "text": "大家的笑容，还有开遍整个会场的缤纷花朵……我永～远都不会忘记的！"
+        }
+    },
+    {
         "id": "la-text_cv-live_dial_chr-00001_00001-to-00002",
         "data": {
             "id": "la-text_cv-live_dial_chr-00001_00001-to-00002",
@@ -118812,6 +119411,20 @@
         }
     },
     {
+        "id": "la-text_cv-live_dial_chr-00001_00013-5-uniq-0102-00_00001-to-00013",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00001_00013-5-uniq-0102-00_00001-to-00013",
+            "text": "AZKi亲～让大家看看我们SorAZ的情谊吧！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00001_00013-5-uniq-0102-00_00013-to-00001",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00001_00013-5-uniq-0102-00_00013-to-00001",
+            "text": "谢谢♪　啊，是心形的花瓣～好可爱～！"
+        }
+    },
+    {
         "id": "la-text_cv-live_dial_chr-00001_00013-to-00001",
         "data": {
             "id": "la-text_cv-live_dial_chr-00001_00013-to-00001",
@@ -118977,6 +119590,20 @@
         "data": {
             "id": "la-text_cv-live_dial_chr-00001_00037-to-00001",
             "text": "谢谢，一起享受舞台乐趣吧！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00001_00039-5-uniq-0103-00_00001-to-00039",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00001_00039-5-uniq-0103-00_00001-to-00039",
+            "text": "呵呵……伊吕波酱，你怎么啦？笑得这么开心。"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00001_00039-5-uniq-0103-00_00039-to-00001",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00001_00039-5-uniq-0103-00_00039-to-00001",
+            "text": "啊哈哈！突然大叫会吓到大家的啦～"
         }
     },
     {
@@ -126295,6 +126922,20 @@
         }
     },
     {
+        "id": "la-text_cv-live_dial_chr-00013_00001-5-uniq-0101-00_00001-to-00013",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00013_00001-5-uniq-0101-00_00001-to-00013",
+            "text": "啊，是笑得软绵绵的空酱！呵呵……真可爱♪"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00013_00001-5-uniq-0101-00_00013-to-00001",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00013_00001-5-uniq-0101-00_00013-to-00001",
+            "text": "你看，空酱！观众席充满了应援棒的光！"
+        }
+    },
+    {
         "id": "la-text_cv-live_dial_chr-00013_00001-to-00013",
         "data": {
             "id": "la-text_cv-live_dial_chr-00013_00001-to-00013",
@@ -126397,6 +127038,41 @@
         "data": {
             "id": "la-text_cv-live_dial_chr-00013_00013-5-uniq-0002-00_myself",
             "text": "只要有大家陪伴，我可以去到任何地方。现在的我，不再是孤单一人了"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00013_00013-5-uniq-0102-00_00001-to-00013",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00013_00013-5-uniq-0102-00_00001-to-00013",
+            "text": "嗯！让大家的脸上都绽放出笑容之花！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00013_00013-5-uniq-0102-00_00013-to-00001",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00013_00013-5-uniq-0102-00_00013-to-00001",
+            "text": "来，空酱。你头上沾到花瓣了哦♪"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00013_00013-5-uniq-0102-00_00013-to-00039",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00013_00013-5-uniq-0102-00_00013-to-00039",
+            "text": "在花团锦簇里跳舞的Gozaru桑，好像花妖哦♪"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00013_00013-5-uniq-0102-00_00039-to-00013",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00013_00013-5-uniq-0102-00_00039-to-00013",
+            "text": "没有啦～不过，淡淡的薰衣草色很好看呢。"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00013_00013-5-uniq-0102-00_myself",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00013_00013-5-uniq-0102-00_myself",
+            "text": "闭上眼睛就能看到美丽的花朵……呵呵，是我和大家的共同回忆呢♪"
         }
     },
     {
@@ -126943,6 +127619,20 @@
         "data": {
             "id": "la-text_cv-live_dial_chr-00013_00037-to-00013",
             "text": "KONKOYO～！我是holoX的脑力担当～！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00013_00039-5-uniq-0103-00_00013-to-00039",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00013_00039-5-uniq-0103-00_00013-to-00039",
+            "text": "伊吕波酱！我们一起让大家看看AZIro的精彩表现吧！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00013_00039-5-uniq-0103-00_00039-to-00013",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00013_00039-5-uniq-0103-00_00039-to-00013",
+            "text": "呵呵……蹦来蹦去的。Gozaru桑真可爱啊～♪"
         }
     },
     {
@@ -144740,6 +145430,20 @@
         }
     },
     {
+        "id": "la-text_cv-live_dial_chr-00039_00001-5-uniq-0101-00_00001-to-00039",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00039_00001-5-uniq-0101-00_00001-to-00039",
+            "text": "欸？！啊、那个……非常感谢前辈……！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00039_00001-5-uniq-0101-00_00039-to-00001",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00039_00001-5-uniq-0101-00_00039-to-00001",
+            "text": "空前辈就像花一样楚楚动人……也太可爱了吧！！"
+        }
+    },
+    {
         "id": "la-text_cv-live_dial_chr-00039_00001-to-00039",
         "data": {
             "id": "la-text_cv-live_dial_chr-00039_00001-to-00039",
@@ -144800,6 +145504,20 @@
         "data": {
             "id": "la-text_cv-live_dial_chr-00039_00012-to-00039",
             "text": "风真外送！出动了是也～！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00039_00013-5-uniq-0102-00_00013-to-00039",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00039_00013-5-uniq-0102-00_00013-to-00039",
+            "text": "欸嘿，欸嘿嘿♪　真是的～AZKi亲总是这么会夸人～"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00039_00013-5-uniq-0102-00_00039-to-00013",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00039_00013-5-uniq-0102-00_00039-to-00013",
+            "text": "嗯嗯。这身衣服超级凸显AZKi亲的清纯气质啊～"
         }
     },
     {
@@ -145003,6 +145721,41 @@
         "data": {
             "id": "la-text_cv-live_dial_chr-00039_00039-5-uniq-0032-00_myself",
             "text": "风真永远会跟着自己的信念前进！请大家多指教了！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00039_00039-5-uniq-0103-00_00001-to-00039",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00039_00039-5-uniq-0103-00_00001-to-00039",
+            "text": "花香好好闻，风真有点陶醉了，嘿嘿♪"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00039_00039-5-uniq-0103-00_00013-to-00039",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00039_00039-5-uniq-0103-00_00013-to-00039",
+            "text": "那是自然是也！要让AZIro的花盛开在整个会场咯～！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00039_00039-5-uniq-0103-00_00039-to-00001",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00039_00039-5-uniq-0103-00_00039-to-00001",
+            "text": "像花儿一样清纯……那就是空前辈啊～！"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00039_00039-5-uniq-0103-00_00039-to-00013",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00039_00039-5-uniq-0103-00_00039-to-00013",
+            "text": "哇，AZKi亲你快看！是花瓣雨啊～～～♪"
+        }
+    },
+    {
+        "id": "la-text_cv-live_dial_chr-00039_00039-5-uniq-0103-00_myself",
+        "data": {
+            "id": "la-text_cv-live_dial_chr-00039_00039-5-uniq-0103-00_myself",
+            "text": "嘿嘿，诸位的应援，反倒让风真脸上绽开笑容了是也……♪"
         }
     },
     {

@@ -84,6 +84,27 @@
         }
     },
     {
+        "id": "la-cd-exchange_booth_fixed_item-unlock-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0032-description",
+        "data": {
+            "id": "la-cd-exchange_booth_fixed_item-unlock-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0032-description",
+            "text": "解锁条件：完成第2章主线任务"
+        }
+    },
+    {
+        "id": "la-cd-exchange_booth_fixed_item-unlock-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0034-description",
+        "data": {
+            "id": "la-cd-exchange_booth_fixed_item-unlock-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0034-description",
+            "text": "解锁条件：完成区域任务“黑夜盛宴，火花四溅追逐战”"
+        }
+    },
+    {
+        "id": "la-cd-exchange_booth_fixed_item-unlock-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0036-description",
+        "data": {
+            "id": "la-cd-exchange_booth_fixed_item-unlock-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0036-description",
+            "text": "解锁条件：完成第3章主线任务"
+        }
+    },
+    {
         "id": "la-cd-exchange_booth_fixed_item_unlock-item-mini-game-chase-coin",
         "data": {
             "id": "la-cd-exchange_booth_fixed_item_unlock-item-mini-game-chase-coin",
@@ -648,6 +669,13 @@
         "data": {
             "id": "la-music_lock_description-m0301",
             "text": "解锁条件：完成第2章主线任务"
+        }
+    },
+    {
+        "id": "la-music_lock_description-m0354",
+        "data": {
+            "id": "la-music_lock_description-m0354",
+            "text": "解锁条件：完成第3章主线任务"
         }
     },
     {

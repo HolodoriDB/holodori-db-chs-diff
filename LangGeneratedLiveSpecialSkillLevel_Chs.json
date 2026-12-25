@@ -798,6 +798,48 @@
         }
     },
     {
+        "id": "la-generated-live_special_skill-card-00001-5-uniq-0101-00.1-description",
+        "data": {
+            "id": "la-generated-live_special_skill-card-00001-5-uniq-0101-00.1-description",
+            "text": "在 14 秒内得分辅助效果95%"
+        }
+    },
+    {
+        "id": "la-generated-live_special_skill-card-00001-5-uniq-0101-00.2-description",
+        "data": {
+            "id": "la-generated-live_special_skill-card-00001-5-uniq-0101-00.2-description",
+            "text": "在 14 秒内得分辅助效果[highlight]115[/highlight]%"
+        }
+    },
+    {
+        "id": "la-generated-live_special_skill-card-00013-5-uniq-0102-00.1-description",
+        "data": {
+            "id": "la-generated-live_special_skill-card-00013-5-uniq-0102-00.1-description",
+            "text": "在 12 秒内得分辅助效果110%"
+        }
+    },
+    {
+        "id": "la-generated-live_special_skill-card-00013-5-uniq-0102-00.2-description",
+        "data": {
+            "id": "la-generated-live_special_skill-card-00013-5-uniq-0102-00.2-description",
+            "text": "在 12 秒内得分辅助效果[highlight]135[/highlight]%"
+        }
+    },
+    {
+        "id": "la-generated-live_special_skill-card-00039-5-uniq-0103-00.1-description",
+        "data": {
+            "id": "la-generated-live_special_skill-card-00039-5-uniq-0103-00.1-description",
+            "text": "在 11 秒内得分辅助效果120%"
+        }
+    },
+    {
+        "id": "la-generated-live_special_skill-card-00039-5-uniq-0103-00.2-description",
+        "data": {
+            "id": "la-generated-live_special_skill-card-00039-5-uniq-0103-00.2-description",
+            "text": "在 11 秒内得分辅助效果[highlight]145[/highlight]%"
+        }
+    },
+    {
         "id": "la-generated-live_special_skill-card-00036-5-uniq-0029-00.2-description",
         "data": {
             "id": "la-generated-live_special_skill-card-00036-5-uniq-0029-00.2-description",

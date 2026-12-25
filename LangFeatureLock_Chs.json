@@ -112,6 +112,13 @@
         }
     },
     {
+        "id": "la-feature_lock-live-negative-scroll-speed",
+        "data": {
+            "id": "la-feature_lock-live-negative-scroll-speed",
+            "text": "解锁条件：12/26 11:00"
+        }
+    },
+    {
         "id": "la-feature_lock-live-title",
         "data": {
             "id": "la-feature_lock-live-title",
@@ -137,6 +144,13 @@
         "data": {
             "id": "la-feature_lock-menu-title",
             "text": "菜单"
+        }
+    },
+    {
+        "id": "la-feature_lock-mini-game-trial-play",
+        "data": {
+            "id": "la-feature_lock-mini-game-trial-play",
+            "text": "解锁条件：阅读主线任务第4话"
         }
     },
     {
@@ -424,6 +438,48 @@
         "data": {
             "id": "la-feature_lock-work-title",
             "text": "Holowork"
+        }
+    },
+    {
+        "id": "la-feature_lock_desc-chase",
+        "data": {
+            "id": "la-feature_lock_desc-chase",
+            "text": "解锁条件：完成第1章的区域任务“黑夜盛宴，火花四溅追逐战”"
+        }
+    },
+    {
+        "id": "la-feature_lock_desc-circuit",
+        "data": {
+            "id": "la-feature_lock_desc-circuit",
+            "text": "解锁条件：阅读主线任务第2章第2话"
+        }
+    },
+    {
+        "id": "la-feature_lock_desc-combo_card_game",
+        "data": {
+            "id": "la-feature_lock_desc-combo_card_game",
+            "text": "解锁条件：阅读主线任务第2章第8话"
+        }
+    },
+    {
+        "id": "la-feature_lock_desc-cooking_puzzle",
+        "data": {
+            "id": "la-feature_lock_desc-cooking_puzzle",
+            "text": "解锁条件：阅读主线任务第1章第11话"
+        }
+    },
+    {
+        "id": "la-feature_lock_desc-shogi",
+        "data": {
+            "id": "la-feature_lock_desc-shogi",
+            "text": "解锁条件：完成第3章的区域任务“浮出水面，开始对决！”"
+        }
+    },
+    {
+        "id": "la-feature_lock_desc-splash_ball",
+        "data": {
+            "id": "la-feature_lock_desc-splash_ball",
+            "text": "解锁条件：阅读主线任务第3章第8话"
         }
     },
     {

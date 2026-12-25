@@ -1,5 +1,12 @@
 [
     {
+        "id": "la-name_cv-live_dial_chr-00001_00001-5-uniq-0101-00_myself",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00001_00001-5-uniq-0101-00_myself",
+            "text": "【相携奔赴梦想 空】SP技能"
+        }
+    },
+    {
         "id": "la-name_cv-live_dial_chr-00002_00002-5-uniq-0104-00_myself",
         "data": {
             "id": "la-name_cv-live_dial_chr-00002_00002-5-uniq-0104-00_myself",
@@ -46,6 +53,13 @@
         "data": {
             "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_myself",
             "text": "【回转☆Ducky Merry-Go-Round 昴】SP技能"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00013_00013-5-uniq-0102-00_myself",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00013_00013-5-uniq-0102-00_myself",
+            "text": "【融化心房的治愈歌姬 AZKi】SP技能"
         }
     },
     {
@@ -214,6 +228,13 @@
         "data": {
             "id": "la-name_cv-live_dial_chr-00037_00037-5-uniq-0124-00_myself",
             "text": "【策略型博士与着迷派对 小夜璃】SP技能"
+        }
+    },
+    {
+        "id": "la-name_cv-live_dial_chr-00039_00039-5-uniq-0103-00_myself",
+        "data": {
+            "id": "la-name_cv-live_dial_chr-00039_00039-5-uniq-0103-00_myself",
+            "text": "【传递笑容的多彩舞步 伊吕波】SP技能"
         }
     },
     {
@@ -431,6 +452,34 @@
         "data": {
             "id": "la-name_live_dial_voice_card_00001-5-uniq-0000-00_myself",
             "text": "【Rainbow’s Devotion 空】 SP技能"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00001-5-uniq-0101-00_00001-to-00013",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00001-5-uniq-0101-00_00001-to-00013",
+            "text": "【相携奔赴梦想 空】空&AZKi"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00001-5-uniq-0101-00_00001-to-00039",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00001-5-uniq-0101-00_00001-to-00039",
+            "text": "【相携奔赴梦想 空】空&伊吕波"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00001-5-uniq-0101-00_00013-to-00001",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00001-5-uniq-0101-00_00013-to-00001",
+            "text": "【相携奔赴梦想 空】AZKi&空"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00001-5-uniq-0101-00_00039-to-00001",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00001-5-uniq-0101-00_00039-to-00001",
+            "text": "【相携奔赴梦想 空】伊吕波&空"
         }
     },
     {
@@ -1075,6 +1124,34 @@
         "data": {
             "id": "la-name_live_dial_voice_card_00013-5-uniq-0002-00_myself",
             "text": "【A Flower in Full Bloom AZKi】 SP技能"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00013-5-uniq-0102-00_00001-to-00013",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00013-5-uniq-0102-00_00001-to-00013",
+            "text": "【融化心房的治愈歌姬 AZKi】空&AZKi"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00013-5-uniq-0102-00_00013-to-00001",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00013-5-uniq-0102-00_00013-to-00001",
+            "text": "【融化心房的治愈歌姬 AZKi】AZKi&空"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00013-5-uniq-0102-00_00013-to-00039",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00013-5-uniq-0102-00_00013-to-00039",
+            "text": "【融化心房的治愈歌姬 AZKi】AZKi&伊吕波"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00013-5-uniq-0102-00_00039-to-00013",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00013-5-uniq-0102-00_00039-to-00013",
+            "text": "【融化心房的治愈歌姬 AZKi】伊吕波&AZKi"
         }
     },
     {
@@ -2818,6 +2895,34 @@
         "data": {
             "id": "la-name_live_dial_voice_card_00039-5-uniq-0032-00_myself",
             "text": "【Blade Flash 伊吕波】 SP技能"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00039-5-uniq-0103-00_00001-to-00039",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00039-5-uniq-0103-00_00001-to-00039",
+            "text": "【传递笑容的多彩舞步 伊吕波】空&伊吕波"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00039-5-uniq-0103-00_00013-to-00039",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00039-5-uniq-0103-00_00013-to-00039",
+            "text": "【传递笑容的多彩舞步 伊吕波】AZKi&伊吕波"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00039-5-uniq-0103-00_00039-to-00001",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00039-5-uniq-0103-00_00039-to-00001",
+            "text": "【传递笑容的多彩舞步 伊吕波】伊吕波&空"
+        }
+    },
+    {
+        "id": "la-name_live_dial_voice_card_00039-5-uniq-0103-00_00039-to-00013",
+        "data": {
+            "id": "la-name_live_dial_voice_card_00039-5-uniq-0103-00_00039-to-00013",
+            "text": "【传递笑容的多彩舞步 伊吕波】伊吕波&AZKi"
         }
     },
     {

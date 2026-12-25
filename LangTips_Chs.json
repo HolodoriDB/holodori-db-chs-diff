@@ -399,6 +399,27 @@
         }
     },
     {
+        "id": "la-tips-hint-live-option-detail-connection-status-color-title",
+        "data": {
+            "id": "la-tips-hint-live-option-detail-connection-status-color-title",
+            "text": "彩色"
+        }
+    },
+    {
+        "id": "la-tips-hint-live-option-detail-connection-status-display-title",
+        "data": {
+            "id": "la-tips-hint-live-option-detail-connection-status-display-title",
+            "text": "显示"
+        }
+    },
+    {
+        "id": "la-tips-hint-live-option-detail-connection-status-position-title",
+        "data": {
+            "id": "la-tips-hint-live-option-detail-connection-status-position-title",
+            "text": "配置"
+        }
+    },
+    {
         "id": "la-tips-hint-live_card_leveling-title",
         "data": {
             "id": "la-tips-hint-live_card_leveling-title",
@@ -431,6 +452,13 @@
         "data": {
             "id": "la-tips-hint-live_multi_live_cooperation_auto_play_allow-title",
             "text": "允许自动游戏"
+        }
+    },
+    {
+        "id": "la-tips-hint-live_option_auto_retry-title",
+        "data": {
+            "id": "la-tips-hint-live_option_auto_retry-title",
+            "text": "自动重试"
         }
     },
     {
@@ -472,7 +500,7 @@
         "id": "la-tips-hint-live_option_detail_fast_slow_display-title",
         "data": {
             "id": "la-tips-hint-live_option_detail_fast_slow_display-title",
-            "text": "SLOW·FAST显示"
+            "text": "SLOW/FAST显示"
         }
     },
     {
@@ -511,6 +539,20 @@
         }
     },
     {
+        "id": "la-tips-hint-live_option_detail_pause_button-title",
+        "data": {
+            "id": "la-tips-hint-live_option_detail_pause_button-title",
+            "text": "暂停按键"
+        }
+    },
+    {
+        "id": "la-tips-hint-live_option_detail_perfect_plus_display-title",
+        "data": {
+            "id": "la-tips-hint-live_option_detail_perfect_plus_display-title",
+            "text": "显示PERFECT+"
+        }
+    },
+    {
         "id": "la-tips-hint-live_option_detail_rhythm_support-title",
         "data": {
             "id": "la-tips-hint-live_option_detail_rhythm_support-title",
@@ -543,6 +585,13 @@
         "data": {
             "id": "la-tips-hint-live_option_detail_skill_effect_above_judgement_text-title",
             "text": "判定文字上的技能效果"
+        }
+    },
+    {
+        "id": "la-tips-hint-live_option_detail_skip_retry_performance-title",
+        "data": {
+            "id": "la-tips-hint-live_option_detail_skip_retry_performance-title",
+            "text": "重试时跳过特效"
         }
     },
     {
@@ -592,6 +641,20 @@
         "data": {
             "id": "la-tips-hint-live_option_detail_tap_vibration-title",
             "text": "点击时震动"
+        }
+    },
+    {
+        "id": "la-tips-hint-live_option_detail_technical_achievement_rate_display-title",
+        "data": {
+            "id": "la-tips-hint-live_option_detail_technical_achievement_rate_display-title",
+            "text": "显示技术达成率"
+        }
+    },
+    {
+        "id": "la-tips-hint-live_option_detail_timing_judgement_live_option_auto_retry-title",
+        "data": {
+            "id": "la-tips-hint-live_option_detail_timing_judgement_live_option_auto_retry-title",
+            "text": "显示FAST/SLOW详情"
         }
     },
     {
@@ -840,6 +903,62 @@
         }
     },
     {
+        "id": "la-tips-hint-live_versus_mode_select-title",
+        "data": {
+            "id": "la-tips-hint-live_versus_mode_select-title",
+            "text": "选择模式"
+        }
+    },
+    {
+        "id": "la-tips-hint-live_versus_option_player_list-title",
+        "data": {
+            "id": "la-tips-hint-live_versus_option_player_list-title",
+            "text": "玩家一览"
+        }
+    },
+    {
+        "id": "la-tips-hint-live_versus_option_ranking_header-title",
+        "data": {
+            "id": "la-tips-hint-live_versus_option_ranking_header-title",
+            "text": "顶部"
+        }
+    },
+    {
+        "id": "la-tips-hint-live_versus_option_ranking_lane-title",
+        "data": {
+            "id": "la-tips-hint-live_versus_option_ranking_lane-title",
+            "text": "轨道"
+        }
+    },
+    {
+        "id": "la-tips-hint-live_versus_option_score_difference-title",
+        "data": {
+            "id": "la-tips-hint-live_versus_option_score_difference-title",
+            "text": "与其他玩家的分差"
+        }
+    },
+    {
+        "id": "la-tips-hint-live_versus_option_score_lane-title",
+        "data": {
+            "id": "la-tips-hint-live_versus_option_score_lane-title",
+            "text": "显示分数（轨道）"
+        }
+    },
+    {
+        "id": "la-tips-hint-live_versus_room_setting-title",
+        "data": {
+            "id": "la-tips-hint-live_versus_room_setting-title",
+            "text": "同乐大对决房间设置"
+        }
+    },
+    {
+        "id": "la-tips-hint-live_versus_user_setting-title",
+        "data": {
+            "id": "la-tips-hint-live_versus_user_setting-title",
+            "text": "用户设置"
+        }
+    },
+    {
         "id": "la-tips-hint-marathon_mission-title",
         "data": {
             "id": "la-tips-hint-marathon_mission-title",
@@ -914,6 +1033,13 @@
         "data": {
             "id": "la-tips-live-title",
             "text": "小队"
+        }
+    },
+    {
+        "id": "la-tips-live_practice-title",
+        "data": {
+            "id": "la-tips-live_practice-title",
+            "text": "练习模式"
         }
     },
     {
